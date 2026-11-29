@@ -1,8 +1,24 @@
 {
-  "generated_at": "2026-11-29T14:42:14Z",
+  "generated_at": "2026-11-29T15:42:11Z",
   "mode": "tournament",
-  "request_id": "20261129T144147Z-9280",
-  "questions": [],
+  "request_id": "20261129T154149Z-2700",
+  "questions": [
+    {
+      "question_id": 47028,
+      "post_id": 46771,
+      "type": "binary",
+      "tournament": "Seasonal tournament",
+      "title": "Will VVD withdraw from the Dutch government before January 1, 2027?",
+      "url": "https://www.metaculus.com/questions/46771",
+      "background": "The [People's Party for Freedom and Democracy ](https://en.wikipedia.org/wiki/People%27s_Party_for_Freedom_and_Democracy)(Volkspartij voor Vrijheid en Democratie, or VVD in Dutch) is a centre-right conservative-liberal political party in the Netherlands. [Dilan Yeşilgöz-Zegerius](https://en.wikipedia.org/wiki/Dilan_Ye%C5%9Filg%C3%B6z) has led the party since August 2023 and is a deputy prime minister in the current [Jetten cabinet](https://en.wikipedia.org/wiki/Jetten_cabinet), which has been in office since 23 February 2026. It is a minority government, formed after the [2025 general election](https://en.wikipedia.org/wiki/2025_Dutch_general_election \"2025 Dutch general election\"), and consists of the [social liberal](https://en.wikipedia.org/wiki/Social_liberal \"Social liberal\") [Democrats 66](https://en.wikipedia.org/wiki/Democrats_66 \"Democrats 66\") (D66), the VVD and the [Christian Democratic Appeal](https://en.wikipedia.org/wiki/Christian_Democratic_Appeal \"Christian Democratic Appeal\") (CDA). There are nine VVD representatives in total out of the 28 ministers and state secretaries who make up [the Jetten cabinet](https://en.wikipedia.org/wiki/Jetten_cabinet).\n\nOn November 11, 2026, it was reported that [D66 and CDA reached an agreement](https://nltimes.nl/2026/11/11/two-cabinet-parties-make-income-assets-tax-deal-left-center-vvd-wavering) with opposition parties on a deal to increase taxes on wealthier people while lowering income tax for workers. Yeşilgöz-Zegerius stated that [the governing coalition could collapse](https://nltimes.nl/2026/11/11/dutch-cabinet-crisis-vvd-leave-coalition-tax-deal-left-center) after her party was left out of the deal. Six days later, [a government collapse was averted](https://www.iamexpat.nl/expat-info/dutch-news/coalition-crisis-averted-d66-vvd-cda-strike-last-minute-deal) after lengthy negotiations and a press conference. However, it remains unclear as to whether the tax deal will be approved by the Senate and how the parties can continue to govern.\n\n`{\"format\": \"metac_reveal_and_close_in_period\", \"info\": {\"post_id\": 46734, \"question_id\": 46992}}`",
+      "resolution_criteria": "This question resolves as **Yes** if, before January 1, 2027, the VVD officially announces that it intends to withdraw from the Dutch coalition government.",
+      "fine_print": "A partial resignation of less than all VVD ministers and state secretaries from the cabinet will not count.\n\nThe resignations must be announced but need not take effect before 2027.\n\n***\nThis question's information (resolution criteria, fine print, background info, etc) is synced with an [original identical question](https://www.metaculus.com/questions/46734) which opened on 2026-11-23 18:00:00.",
+      "open_time": "2026-11-29T15:00:00Z",
+      "close_time": "2026-11-29T18:00:00Z",
+      "scheduled_resolution_time": "2027-01-01T17:00:00Z",
+      "deadline": "2026-11-29T18:00:00Z"
+    }
+  ],
   "skipped": [],
   "errors": [],
   "kept_up_to_date": {
