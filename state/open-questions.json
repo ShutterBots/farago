@@ -1,8 +1,24 @@
 {
-  "generated_at": "2026-11-28T23:41:49Z",
+  "generated_at": "2026-11-29T00:42:42Z",
   "mode": "tournament",
-  "request_id": "20261128T234124Z-5309",
-  "questions": [],
+  "request_id": "20261129T004214Z-7316",
+  "questions": [
+    {
+      "question_id": 47017,
+      "post_id": 46760,
+      "type": "binary",
+      "tournament": "Seasonal tournament",
+      "title": "Will Moderna and Merck's FDA application for intismeran autogene for melanoma be submitted before 2027?",
+      "url": "https://www.metaculus.com/questions/46760",
+      "background": "Reuters: [Merck/Moderna cancer vaccine cuts melanoma death or recurrence risk by 42%, shares fall](https://www.reuters.com/legal/litigation/merckmoderna-cancer-vaccine-cuts-risk-death-or-recurrence-melanoma-by-over-40-2026-10-22/)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"53995f7794033de8\", \"sheet_id\": \"151\"}}`",
+      "resolution_criteria": "This question resolves as **Yes** if, before January 1, 2027, a complete biologics license application is submitted by Moderna or Merck seeking FDA approval of intismeran autogene for melanoma.",
+      "fine_print": "Combination applications, including with pembrolizumab, count. \n\nA rolling submission counts as long as there is confirmation of the final portion being submitted.",
+      "open_time": "2026-11-29T00:00:00Z",
+      "close_time": "2026-11-29T03:00:00Z",
+      "scheduled_resolution_time": "2027-01-01T00:00:00Z",
+      "deadline": "2026-11-29T03:00:00Z"
+    }
+  ],
   "skipped": [],
   "errors": [],
   "kept_up_to_date": {
