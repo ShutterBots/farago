@@ -1,8 +1,32 @@
 {
-  "generated_at": "2026-11-29T05:42:15Z",
+  "generated_at": "2026-11-29T06:42:01Z",
   "mode": "tournament",
-  "request_id": "20261129T054151Z-9546",
-  "questions": [],
+  "request_id": "20261129T064133Z-1349",
+  "questions": [
+    {
+      "question_id": 47019,
+      "post_id": 46762,
+      "type": "multiple_choice",
+      "tournament": "Seasonal tournament",
+      "title": "Who will be ranked first in the Men's FIS Alpine Ski World Cup standings at the end of 2026?",
+      "url": "https://www.metaculus.com/questions/46762",
+      "background": "Skiracing:[Shiffrin Shifts Schedule as Odermatt Chases Sixth Straight World Cup Title](https://skiracing.com/shiffrin-schedule-odermatt-world-cup-title/)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"88cd9c1d781b2bb6\", \"sheet_id\": \"155\"}}`",
+      "resolution_criteria": "This question will resolve as the person who is ranked first in the 2026-27 Men's FIS Alpine Ski World Cup [standings](https://www.fis-ski.com/DB/alpine-skiing/cup-standings.html) on December 31, 2026.",
+      "fine_print": "This question will resolve based upon the last ranking on December 31, 2026, after any changes during the day have been applied.\n\nIf an individual other than one of the people listed is ranked first, this question will resolve as Other.",
+      "open_time": "2026-11-29T06:00:00Z",
+      "close_time": "2026-11-29T09:00:00Z",
+      "scheduled_resolution_time": "2027-01-01T00:00:00Z",
+      "options": [
+        "Lucas Pinheiro Braathen",
+        "Marco Odermatt",
+        "Loïc Meillard",
+        "River Radamus",
+        "Raphael Haaser",
+        "Other"
+      ],
+      "deadline": "2026-11-29T09:00:00Z"
+    }
+  ],
   "skipped": [],
   "errors": [],
   "kept_up_to_date": {
