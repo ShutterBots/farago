@@ -1,0 +1,29 @@
+{
+  "question_id": 47018,
+  "post_id": 46761,
+  "type": "numeric",
+  "percentiles": {
+    "0.5": -65.6,
+    "1": -64.2,
+    "2": -62.7,
+    "5": -60.6,
+    "10": -58.95,
+    "15": -57.85,
+    "20": -57.05,
+    "25": -56.4,
+    "30": -55.8,
+    "40": -54.75,
+    "50": -53.8,
+    "60": -52.85,
+    "70": -51.8,
+    "75": -51.2,
+    "80": -50.55,
+    "85": -49.8,
+    "90": -48.8,
+    "95": -47.3,
+    "98": -45.4,
+    "99": -44.2,
+    "99.5": -43.0
+  },
+  "reasoning": "**Question.** The lowest 2 m temperature that NOAA's Global Monitoring Laboratory records at Summit Station, Greenland, from 1 to 31 December 2026, taken from its data archive. It resolves once the December file is published in early January.\n\n**Base rate.** In NOAA's hourly archive files the December minimum in 17 near-complete years (2008-2025, without 2013) ranged from -62.5 °C (2015) to -49.8 °C (2025), with a median of -55.5 °C and a standard deviation of 3.3 °C. The one-minute files run 1.0 to 1.9 °C lower than the hourly averages (December 2023, 2024 and 2025), and the question does not say which resolution counts, so I blend both. Mild months have milder minima: across December to February the minimum warms by about 0.7 °C for each degree in the monthly mean.\n\n**Recent evidence.**\n- A record-early sudden stratospheric warming around 11 November is now coupling downward. The AER polar vortex blog (23 November) expects Greenland blocking and possibly the most negative December NAO since 2009 and 2010. Those two Decembers had minima of -55.3 and -53.3 °C. December 2025, which also followed a November warming, had -49.8 °C.\n- Summit read -33.2 °C at 03:40 UTC on 29 November (NOAA). The ECMWF and GFS ensembles (Open-Meteo, 29 November) keep the first two weeks of December mild, with member minima near -42 to -44 °C. The ECMWF 46-day ensemble puts the December mean near -35 °C against a normal of -38 °C, and its 51 members reach minima of -42 to -54 °C (median -49 °C), mostly after mid-month.\n- Over the past year both models' monthly minima at Summit were about 3 °C warmer than NOAA's hourly minima, so the ensembles point to roughly -52 to -54 °C.\n\n**What would change it.** If the block breaks in late December and clear, calm nights follow, the minimum falls to -58 °C or lower, as in 2012 and 2022 after mild first halves. A month as cloudy and warm as December 2025 would stay above -50 °C.\n\n**Forecast.** Median -53.8 °C, with a 90% range from -60.6 to -47.3 °C."
+}
