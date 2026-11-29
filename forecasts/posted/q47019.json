@@ -1,0 +1,21 @@
+{
+  "question_id": 47019,
+  "post_id": 46762,
+  "type": "multiple_choice",
+  "probabilities": {
+    "Lucas Pinheiro Braathen": 0.222,
+    "Marco Odermatt": 0.725,
+    "Loïc Meillard": 0.032,
+    "River Radamus": 0.003,
+    "Raphael Haaser": 0.004,
+    "Other": 0.014
+  },
+  "reasoning": "**What is asked.** Who is first in the men's overall FIS Alpine World Cup standings for 2026-27 on 31 December 2026. Three races are done and fourteen more are scheduled before year end.\n\n**Starting point.** Standings after the Sölden giant slalom and the Levi and Gurgl slaloms (OA Sport table, 22 Nov): Pinheiro Braathen 200, Meillard 151, Haugan 113 ... Odermatt 60, Radamus 50, Haaser 45. Odermatt trails by 140 but has not had a speed race yet. Left before 31 Dec: 4 giant slaloms, 4 downhills, 3 super-Gs and 3 slaloms. That is 11 starts for Odermatt and 7 for Braathen, who may add a super-G.\n\n**Evidence.**\n- Scoring rates. Last season Odermatt averaged 78 points per downhill, 61 per super-G and 55 per giant slalom (1,626 in all); Braathen averaged 61 per giant slalom and 46 per slalom (1,058). At those rates Odermatt ends December near 775 and Braathen near 585 if every race runs. Last season Odermatt led 765 to 302 after the Val Gardena races in mid-December.\n- Weather. The Copper Mountain super-G on 28 Nov was cancelled for snow and wind (AP, 28 Nov) and no replacement date has been named, which cost Odermatt one of his best chances. FIS cleared all four Beaver Creek races for 3-6 Dec (Ski Racing, 23 Nov), but speed races in Colorado are often lost; Beaver Creek dropped a downhill in 2025.\n- Form. Braathen won in Sölden and Levi, and bwin had him favourite for the 29 Nov giant slalom at 2.75 against 4.00 for Odermatt (odds of 27 Nov).\n\n**What would flip it.** Braathen stays in front if he keeps scoring about 70 a race, if two or three more speed races are lost without a make-up, or if Odermatt is injured or blanks several times. Meillard needs both to falter. A simulation of the remaining races with these rates, cancellation risk and injury risk gives Odermatt about 72%, Braathen 22% and Meillard 3%. Radamus and Haaser are far back.\n\n**Forecast.** Odermatt 72.5%, Pinheiro Braathen 22.2%, Meillard 3.2%, Other 1.4%, Haaser 0.4%, Radamus 0.3%.",
+  "posted_at": "2026-11-29T07:05:17Z",
+  "posted_as": "Lucas Pinheiro Braathen: 21.9%, Marco Odermatt: 71.6%, Loïc Meillard: 3.2%, River Radamus: 1.0%, Raphael Haaser: 1.0%, Other: 1.4% (adjusted so every option has at least 1% and the total is 100%)",
+  "question_title": "Who will be ranked first in the Men's FIS Alpine Ski World Cup standings at the end of 2026?",
+  "question_url": "https://www.metaculus.com/questions/46762",
+  "tournaments": [
+    "fall-futureeval-2026"
+  ]
+}
