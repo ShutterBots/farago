@@ -1,8 +1,29 @@
 {
-  "generated_at": "2026-11-29T02:42:16Z",
+  "generated_at": "2026-11-29T03:42:29Z",
   "mode": "tournament",
-  "request_id": "20261129T024154Z-5251",
-  "questions": [],
+  "request_id": "20261129T034203Z-7364",
+  "questions": [
+    {
+      "question_id": 47018,
+      "post_id": 46761,
+      "type": "numeric",
+      "tournament": "Seasonal tournament",
+      "title": "What will be the lowest temperature at Summit, Greenland during December 2026?",
+      "url": "https://www.metaculus.com/questions/46761",
+      "background": "The Weather Channel:[An early polar vortex? What super El Niño says about it](https://weather.com/2026/10/27/forecast/national/polar-vortex-early-season-stretch-super-el-nino-us)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"442941ef29c24fc2\", \"sheet_id\": \"137\"}}`",
+      "resolution_criteria": "This question will resolve as the lowest temperature recorded by NOAA at Summit, Greenland during December 2026.",
+      "fine_print": "Specifically, the source for this question will be the [NOAA 2m sensor](https://gml.noaa.gov/dv/site/sum/met.html) and its [data archive](https://gml.noaa.gov/aftp/data/meteorology/in-situ/sum/).",
+      "open_time": "2026-11-29T03:00:00Z",
+      "close_time": "2026-11-29T06:00:00Z",
+      "scheduled_resolution_time": "2027-01-01T00:00:00Z",
+      "unit": "°C",
+      "lower_bound": -65.0,
+      "upper_bound": -45.0,
+      "open_lower_bound": true,
+      "open_upper_bound": true,
+      "deadline": "2026-11-29T06:00:00Z"
+    }
+  ],
   "skipped": [],
   "errors": [],
   "kept_up_to_date": {
