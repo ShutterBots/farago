@@ -1,8 +1,30 @@
 {
-  "generated_at": "2026-11-29T17:42:27Z",
+  "generated_at": "2026-11-29T18:42:06Z",
   "mode": "tournament",
-  "request_id": "20261129T174204Z-2299",
-  "questions": [],
+  "request_id": "20261129T184140Z-9157",
+  "questions": [
+    {
+      "question_id": 47020,
+      "post_id": 46763,
+      "type": "discrete",
+      "tournament": "Seasonal tournament",
+      "title": "How many Swiss regions will be classified as \"Very Dry\" or \"Extremely Dry\" according to the Swiss drought platform on January 1, 2027?",
+      "url": "https://www.metaculus.com/questions/46763",
+      "background": "Earth.com: [Altitude once spared forests above mountain towns from drought – that advantage is fading](https://www.earth.com/environment/altitude-once-spared-forests-above-mountain-towns-from-drought-that-advantage-is-fading/)\n\n`{\"format\": \"bot_tournament_question\", \"info\": {\"hash_id\": \"322813d268643dd7\", \"sheet_id\": \"139\"}}`",
+      "resolution_criteria": "This question resolves as the number of Swiss regions classified as \"Very dry\" or \"Extremely dry\" according to the Swiss [National drought platform](https://www.trockenheit.admin.ch/en) when initially accessed by Metaculus on or after January 1, 2027.",
+      "fine_print": "",
+      "open_time": "2026-11-29T18:00:00Z",
+      "close_time": "2026-11-29T21:00:00Z",
+      "scheduled_resolution_time": "2027-01-01T00:00:00Z",
+      "unit": "regions",
+      "lower_bound": 0.0,
+      "upper_bound": 38.0,
+      "open_lower_bound": false,
+      "open_upper_bound": false,
+      "step": 1.0,
+      "deadline": "2026-11-29T21:00:00Z"
+    }
+  ],
   "skipped": [],
   "errors": [],
   "kept_up_to_date": {
