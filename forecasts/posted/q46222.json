@@ -1,0 +1,24 @@
+{
+  "question_id": 46222,
+  "post_id": 46011,
+  "type": "numeric",
+  "percentiles": {
+    "1": -5.6,
+    "5": -3.3,
+    "10": -2.4,
+    "25": -1.1,
+    "50": 0.15,
+    "75": 1.4,
+    "90": 2.7,
+    "95": 3.6,
+    "99": 6.0
+  },
+  "reasoning": "**What is asked.** The percent return of Nasdaq-100 futures (NQ) minus that of S&P 500 futures (ES), from the close on Friday 4 December to the close on Friday 18 December 2026 on Yahoo Finance, in percentage points.\n\n**Starting point.** Neither starting price exists yet. The Nasdaq-100 closed at 26,726 and the S&P 500 at 7,297 on Friday 27 November (Saxo, 30 November). On Monday morning the Nasdaq-100 was up about 0.9% and the S&P 500 about 0.4% (24/7 Wall St, 10:52 a.m. ET). Over two weeks nobody reliably knows which index will do better, so the centre is close to zero.\n\n**The roll.** The December contracts expire on 18 December, so Yahoo's front-month series switches to the March contracts inside the window. March trades above December by the cost of carry, and the Nasdaq-100 pays a smaller dividend than the S&P 500, so its step up is a little larger. That adds roughly 0.15 points to the gap, and I centre there.\n\n**Width.** In ordinary times the two-week gap has a standard deviation of about 1.3 points. November was not ordinary: the S&P 500 fell 3.7% on 20 November and the Nasdaq-100 fell further, then gained 6.8% last week against the S&P 500's 5.6%. Nasdaq volatility is still about 1.4 times the VIX (Saxo, 30 November: VIX 23.81, Nasdaq volatility near 33). I use a standard deviation of about 2.1 points with fat tails.\n\n**Inside the window.** Broadcom and Adobe are due to report on 9 December, the day of the Fed decision; November CPI follows on 10 December; Oracle and Micron are due the week after. The inquiries into Nvidia, among the largest weights in the Nasdaq-100, remain open.\n\n**What would move it.** A rebound in AI shares that holds favours NQ, the higher-beta index. A hawkish Fed, a poor report from Broadcom or Oracle, or bad news on Nvidia favours ES.\n\n**Forecast.** Median +0.15 points; middle half -1.1 to +1.4; 5th to 95th percentile -3.3 to +3.6.",
+  "posted_at": "2026-11-30T18:12:52Z",
+  "posted_as": "1%: -5.6, 5%: -3.3, 10%: -2.4, 25%: -1.1, 50%: 0.15, 75%: 1.4, 90%: 2.7, 95%: 3.6, 99%: 6",
+  "question_title": "How much will Nasdaq-100 Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026? (Dec 7 - Dec 18)",
+  "question_url": "https://www.metaculus.com/questions/46011",
+  "tournaments": [
+    "market-pulse-26q4"
+  ]
+}
