@@ -1,0 +1,31 @@
+{
+  "question_id": 47029,
+  "post_id": 46772,
+  "type": "numeric",
+  "percentiles": {
+    "1": 122.2,
+    "2": 137.2,
+    "5": 157.0,
+    "10": 173.2,
+    "15": 184.0,
+    "20": 192.8,
+    "25": 200.5,
+    "30": 207.6,
+    "35": 214.4,
+    "40": 220.9,
+    "45": 227.4,
+    "50": 234.0,
+    "55": 240.8,
+    "60": 247.9,
+    "65": 255.4,
+    "70": 263.7,
+    "75": 273.1,
+    "80": 284.0,
+    "85": 297.5,
+    "90": 316.0,
+    "95": 349.0,
+    "98": 399.0,
+    "99": 448.0
+  },
+  "reasoning": "**Question.** Moderna's (MRNA) regular-session closing price on 31 December 2026, per Yahoo Finance. The question's range runs from $150 to $300 and both ends are open.\n\n**Starting point.** The last full close was $228.64 on Friday 27 November (stockanalysis.com). On Monday 30 November the stock traded near $238-241 in the first hours, up 4-5% ($240.84 at 09:39 ET, Finexus), on a reported MSCI World inclusion at today's close and a rally in cancer-drug shares. 22 trading days remain after today. The stock is up roughly 675% this year, set its record close of $269.00 on 9 November (intraday $280.80), fell to $195.00 by 20 November and has rebounded since.\n\n**Width.** Daily closes from 1 October to 27 November give 97% annualised volatility (88% over the last 20 sessions), with single days of +14% and -18%. Options agree: implied volatility for the 31 December expiry was about 84% (OptionCharts, 27-30 November), which is a one-standard-deviation move of roughly 25% either way by year-end. I use that width with fatter tails.\n\n**Centre.** I have no edge on direction. Momentum, the 2026 revenue outlook raised on 6 November, index-inclusion buying and year-end reluctance to realise large gains argue up. A price far above the analyst consensus of about $160, Jefferies' target cut to $200 on 25 November and a broad sell-off that day (Investing.com) argue down. Inside the window: an ASH presentation on 12 December, the planned melanoma filing for intismeran, and its kidney-cancer readout, expected by year-end, which could move the stock 20% in either direction. The median is $234, a little under today's price because a volatile stock's median sits below its mean.\n\n**Other outcomes.** A close below $150 needs a failed readout together with a market slide (about 4%). A close above $300 needs a clean readout or another squeeze through the November high (about 14%).\n\n**Forecast.** Median $234; 25th to 75th percentile $200 to $273; 5th to 95th percentile $157 to $349."
+}
