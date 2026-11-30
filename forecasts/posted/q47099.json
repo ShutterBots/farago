@@ -1,0 +1,24 @@
+{
+  "question_id": 47099,
+  "post_id": 46841,
+  "type": "numeric",
+  "percentiles": {
+    "1": 12780,
+    "5": 12900,
+    "10": 12960,
+    "25": 13050,
+    "50": 13125,
+    "75": 13205,
+    "90": 13295,
+    "95": 13360,
+    "99": 13500
+  },
+  "reasoning": "**Question.** The cumulative confirmed Ebola (Bundibugyo) cases in the banner of the DR Congo INSP SitRep whose reporting date is 9 December 2026, expected to be N°209.\n\n**Starting point.** The ebola-tracker.org archive of INSP bulletins, read on 30 Nov 2026, ends with SitRep N°197 for 27 Nov: 12,254 confirmed cases. The 9 Dec bulletin is twelve reporting days later.\n\n**Pace.** Daily increments from that archive for 17 to 27 Nov were +109, +67, +43, +39, +59, +65, +69, +66, +68, +87 and +78. That is 67.5 a day over 14 to 27 Nov, 70 a day over the last seven days and 78 a day over the last three. Weekly totals have crept up: WHO's week 46 was 442 (63 a day), and ECDC counted 517 in the week to 24 Nov (74 a day). Since late October the weekly average has stayed between about 63 and 74 a day, so I centre on roughly 72 to 73 a day, which adds about 870 and gives about 13,125.\n\n**Uncertainty.** Single days swing between about 40 and 110, worth roughly 60 either way over twelve days. The larger risk is a change of level: the rising share of Nord-Kivu and the last three days point up (85 a day gives about 13,270), while better contact follow-up or slower laboratory confirmation points down (58 a day gives about 12,950). INSP also revises its series and reissues corrected bulletins, which can move the total by a few dozen.\n\n**Other outcomes.** A figure below 12,900 needs the pace to drop under about 54 a day straight away. A figure above 13,360 needs more than 92 a day sustained, or an upward reclassification of cases.\n\n**Forecast.** Median 13,125, with a 5 to 95 percent range of 12,900 to 13,360.",
+  "posted_at": "2026-11-30T19:54:12Z",
+  "posted_as": "1%: 12,780, 5%: 12,900, 10%: 12,960, 25%: 13,050, 50%: 13,125, 75%: 13,205, 90%: 13,295, 95%: 13,360, 99%: 13,500",
+  "question_title": "How many cumulative confirmed Ebola cases will DR Congo's INSP report for 9 December 2026?",
+  "question_url": "https://www.metaculus.com/questions/46841",
+  "tournaments": [
+    "minibench"
+  ]
+}
