@@ -1,0 +1,17 @@
+{
+  "question_id": 47105,
+  "post_id": 46847,
+  "type": "discrete",
+  "percentiles": {
+    "1": 0.05,
+    "5": 0.13,
+    "10": 0.165,
+    "25": 0.225,
+    "50": 0.28,
+    "75": 0.335,
+    "90": 0.39,
+    "95": 0.43,
+    "99": 0.505
+  },
+  "reasoning": "**Question.** The month-on-month change of Brazil's IPCA for November 2026 in IBGE's first release, due 11 December 2026.\n\n**Starting point.** The November IPCA-15 (IBGE, 26 Nov; prices collected 15 Oct to 16 Nov) rose 0.22%, below all of roughly 24 forecasts (median 0.36-0.37%). The October IPCA, 0.14%, had also undershot expectations. XP cut its full-month November forecast from 0.42% to 0.31% the same day. The Focus median published 30 Nov (collected to 27 Nov) still shows 0.37%, against 0.38% a week earlier, but that median moves slowly.\n\n**Evidence that moved me.**\n- Composition of the preview: food and beverages +1.51% (0.33 pp) against airfares -9.57%, gasoline -1.23% and residential electricity -0.85%. The electricity fall is the tail of October's switch to the green flag; in the full month, late-October tariff revisions enter instead, which lifts the IPCA a few hundredths above the preview.\n- FGV's IPC-S stayed at 0.38% through the third week of November (published 23 Nov), with food accelerating (1.07%, 1.30%, 1.46%; tomato +35%) while gasoline and airfares softened. Food pressure was still building in the second half of the month.\n- Against that, the last two IBGE prints both surprised down by more than 0.1 pp, cores are soft (XP: average of cores 0.15%, industrial goods -0.23%), and Black Friday discounts fall inside the IPCA collection window (to 1 Dec) but not the preview's. In 2021-2025 the November IPCA printed below the November IPCA-15 every year (0.18% against 0.20% in 2025).\n\n**What the other outcome needs.** A print above 0.40% needs food at home near 2.5% plus a rebound in airfares or in pump prices after the late-November jump in oil. A print below 0.15% needs airfares and fuel to keep falling and fresh-food prices to turn.\n\n**Forecast.** Median 0.28%, slightly under XP's 0.31% because recent surprises have all been to the downside. The 5-95% range is 0.13% to 0.43%, with about 1% above the 0.50% bound."
+}
