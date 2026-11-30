@@ -1,0 +1,14 @@
+{
+  "question_id": 47022,
+  "post_id": 46765,
+  "type": "binary",
+  "probability": 0.85,
+  "reasoning": "**What is asked.** Whether one of Kuwait, the UAE, Qatar, Bahrain, Saudi Arabia, Oman or Jordan officially accuses Iran of launching a missile or drone from Iranian territory at its own territory, for an incident between 1 and 31 December 2026. Intercepted projectiles count. Houthi fire on Saudi Arabia does not.\n\n**Starting point.** Since the war began on 28 February, such accusations have been made in most months. The clear exception is October: an unofficial quiet period lasted about two months, from mid-September to mid-November (The Hill, 23 November). So a silent month is possible, but it needs a pause that has already set in.\n\n**Recent evidence.** The quiet ended on 13 November. Bahrain's Defence Force said it intercepted Iranian air attacks on 15 and 18 November and spoke of a systematic Iranian campaign; Al Jazeera counted four attacks on Bahrain in six days (18 November). Iran's army claimed a drone strike on Kuwait's Ali Al Salem base on 18 November, a day after a US strike on Qeshm Island. On 26 November drones hit a Kuwaiti air-defence site and killed two Italians. Kuwait's defence ministry called it \"Iranian aggression\" and the foreign ministry summoned Iran's ambassador, although Tehran denied the attack and offered a joint inquiry (Euronews, 26 and 27 November; Gulf News, 27 November). No Iranian attack was reported on 27 to 29 November (ISW, 28 November; ABC, 29 November). Talks are stalled, the US blockade continues, and US forces struck an Iranian mine-laying craft on 29 November (ABC). President Trump is reported to be inclined to resume strikes after the New Year if there is no deal (The Hill, 23 November). A thinly traded Polymarket market gives about 60% that Iran targets Kuwait alone by 31 December, under stricter rules.\n\n**What would give No.** Tehran, stung by the reaction to the deaths in Kuwait and facing the New Year deadline, holds fire on its neighbours all month, as it did in October. Or governments blame only unnamed \"hostile\" drones.\n\n**Forecast.** 85% Yes.",
+  "posted_at": "2026-11-30T09:57:21Z",
+  "posted_as": "85.0%",
+  "question_title": "Will Kuwait, the UAE, Qatar, Bahrain, Saudi Arabia, Oman or Jordan officially accuse Iran of a missile or drone strike targeting its territory in December 2026?",
+  "question_url": "https://www.metaculus.com/questions/46765",
+  "tournaments": [
+    "fall-futureeval-2026"
+  ]
+}
