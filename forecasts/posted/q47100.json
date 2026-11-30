@@ -1,0 +1,14 @@
+{
+  "question_id": 47100,
+  "post_id": 46842,
+  "type": "binary",
+  "probability": 0.56,
+  "reasoning": "**Question.** Will an official Houthi military source claim an attack on a Saudi Red Sea port (Jeddah, Yanbu, King Abdullah Port at Rabigh, Jazan, or the adjoining industrial complexes), or will credible media report Houthi fire hitting one, in a statement or report issued between 10 December 00:00 and 11 December 23:59 UTC?\n\n**Base rate.** Since the Houthis declared the Saudi Red Sea ports targets on 25 Nov, qualifying claims came on 25 Nov (Jazan port), 28 Nov (Jazan refinery) and 29 Nov (Jeddah port): three of the five days to 29 Nov, and four of the five overlapping two-day windows. Earlier declared Houthi campaigns kept up roughly three to five claim statements a week for months, which puts a two-day window at about 60 to 75% for as long as the campaign lasts.\n\n**Recent evidence.** On 29 Nov spokesman Yahya Saree claimed five operations, Jeddah port among them, and said the group would keep enforcing \"a siege for a siege\" (Al Jazeera, 30 Nov). On 30 Nov the coalition said it had intercepted a missile and drone attack on western Saudi Arabia and destroyed 16 targets, including at Ras Isa port (Al Jazeera, 30 Nov). Coverage of Mahdi al-Mashat's ceasefire offer through Oman (AP via houseofsaud.com, 29 to 30 Nov) says Riyadh has not engaged and insists on the UN road map, and Yemeni analysts quoted by Al Jazeera doubt it leads to a settlement.\n\n**What gives NO.** A truce or a pause for talks before 10 Dec, which I put near 15 to 20%; two days in which Houthi fire goes to airports, gas plants or Riyadh instead; or statements that name no port. Interceptions alone do not count unless the attack is claimed.\n\n**Forecast.** About 0.82 that the campaign is still running on 10 Dec, times about 0.68 for a qualifying claim inside a two-day window: 56%.",
+  "posted_at": "2026-11-30T19:57:03Z",
+  "posted_as": "56.0%",
+  "question_title": "Will the Houthis claim or be reported to have attacked a Saudi Red Sea port between 10 and 11 December 2026?",
+  "question_url": "https://www.metaculus.com/questions/46842",
+  "tournaments": [
+    "minibench"
+  ]
+}
