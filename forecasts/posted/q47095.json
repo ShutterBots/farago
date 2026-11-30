@@ -1,0 +1,24 @@
+{
+  "question_id": 47095,
+  "post_id": 46837,
+  "type": "numeric",
+  "percentiles": {
+    "1": 148,
+    "5": 163,
+    "10": 169,
+    "25": 177.5,
+    "50": 186,
+    "75": 195.5,
+    "90": 207,
+    "95": 217,
+    "99": 242
+  },
+  "reasoning": "**What is asked.** The November 2026 federal deficit in Table 1 of the Monthly Treasury Statement, in $bn, due on 10 December.\n\n**Starting point.** November 2025 was $173.3bn, with the same calendar as this year: the benefits due on 1 November were paid in October and those due on 1 December fall in December.\n\n**Daily Treasury Statement** (Treasury Fiscal Data, through Wednesday 25 November). Leaving out debt issues and redemptions and cash interest on Treasury securities, month-to-date deposits are $375.7bn and withdrawals $471.5bn: a cash gap of $95.8bn. After the same 17 business days last year the gap was about $71bn. Deposits are flat (withheld taxes up 8%, customs deposits down about a fifth) and spending is up about 6%.\n\n**The last two days.** Friday 27 and Monday 30 November are still to come: this November has 19 business days against 18. Days without large benefit payments run a cash surplus. 28 November 2025 added $8.8bn, and Monday 31 August 2026 about $22bn apart from interest and veterans' benefits. I take $21bn for the two days, which leaves a full-month gap near $75bn against $62bn a year ago.\n\n**From cash to the statement.** The statement's deficit exceeded this cash measure by $111bn in November 2025, $111bn in May 2026 and $104bn in October 2026, mostly accrued interest. With $105bn to $110bn the estimate is $180bn to $185bn. I add a little for two things: veterans' benefits due on 1 December could be paid on 30 November, as those due on 1 September were paid on 31 August, and a plain year-on-year reading of October (receipts down 9%, outlays up 12%) points above $200bn.\n\n**What would make this wrong.** In some months the gap between cash and statement moves by $20bn or more: CBO's estimate for November 2025 was $155bn against the final $173.3bn. Non-cash adjustments can also be large.\n\n**Forecast.** Median $186bn, with a 90% range of $163bn to $217bn.",
+  "posted_at": "2026-11-30T19:02:51Z",
+  "posted_as": "1%: 148, 5%: 163, 10%: 169, 25%: 177.5, 50%: 186, 75%: 195.5, 90%: 207, 95%: 217, 99%: 242",
+  "question_title": "What will the U.S. federal budget deficit for November 2026 be, as reported in the Monthly Treasury Statement (in billions of dollars)?",
+  "question_url": "https://www.metaculus.com/questions/46837",
+  "tournaments": [
+    "minibench"
+  ]
+}
