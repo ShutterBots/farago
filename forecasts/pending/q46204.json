@@ -1,0 +1,17 @@
+{
+  "question_id": 46204,
+  "post_id": 46007,
+  "type": "numeric",
+  "percentiles": {
+    "1": -28.0,
+    "5": -17.5,
+    "10": -13.2,
+    "25": -6.8,
+    "50": -0.5,
+    "75": 5.9,
+    "90": 12.6,
+    "95": 17.2,
+    "99": 29.0
+  },
+  "reasoning": "**What is asked.** The percent return of crude oil futures (Yahoo's CL=F) minus that of S&P 500 futures (ES=F), from the close on Friday 4 December to the close on Friday 18 December 2026, in percentage points.\n\n**Starting point.** Neither starting price exists yet. January WTI settled at $83.08 on Friday 27 November and traded between $83.0 and $83.3 on Monday 30 November, after losing nearly 20% in November (BigGo Finance, 30 November). The S&P 500 closed at 7,297.49 on 27 November (Investing.com, 30 November). I centre close to zero, at -0.5, because the more volatile leg has a median return slightly below its mean.\n\n**Contracts.** CL=F follows the January contract through the whole window: it stops trading on 21 December. Yahoo's ES series ends the window on the final settlement of the December contract on the morning of 18 December, as the sheet of past results shows for 19 December 2025 and 18 September 2026. No step to a later contract falls inside the window on either leg.\n\n**Width.** The sheet's two-week gaps since August are -16.9, +12.5, +4.7, +10.5, -10.7, +15.0, -8.7 and -1.2, a root-mean-square of 11 points. Crude itself has moved about 10% per fortnight. I use a standard deviation near 10.5 with fat tails, since news from the Gulf produces jumps in both directions.\n\n**Inside the window.** OPEC+ met on 29 November and put off its decision on 2027 output targets, with the dispute over capacity pushed to March 2027. The Fed decides on 9 December, with a rate rise expected, and November CPI follows on 10 December. The war with Iran remains the main source of jumps.\n\n**What would move it.** A clash that cuts Gulf exports would lift crude while shares fell. A deal with Iran, or forecasts of a supply surplus in 2027 taking hold, would push the gap below -10.\n\n**Forecast.** Median -0.5 points; middle half -6.8 to +5.9; 5th to 95th percentile -17.5 to +17.2, with about 2% beyond each bound of 25."
+}
