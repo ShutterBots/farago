@@ -1,0 +1,24 @@
+{
+  "question_id": 47106,
+  "post_id": 46848,
+  "type": "numeric",
+  "percentiles": {
+    "1": 57.0,
+    "5": 72.5,
+    "10": 78.5,
+    "25": 87.0,
+    "50": 94.5,
+    "75": 102.0,
+    "90": 110.0,
+    "95": 115.5,
+    "99": 130.0
+  },
+  "reasoning": "**Question.** The headline year-over-year change in South Korea's exports for 1-10 December 2026, from the Korea Customs Service release due 11 December 2026.\n\n**Starting point.** The base is $20.58bn (1-10 December 2025) and both years have 8.5 working days, so the headline equals the change in the daily average. Daily-average exports were up 95.2% in 1-20 November ($4.84bn a day; KCS, 23 Nov) and about 97.7% in 1-10 November ($4.46bn a day, from the $33.46bn total with 7.5 working days against 7.0). A year ago the daily average in 1-10 December was 2% below the 1-20 November rate and 7% above the 1-10 November rate. The same ratios this year give about $40-41bn, or +95% to +98%.\n\n**Evidence that moved me.**\n- Growth is edging down inside November: +111.9% in the first ten days, about +94% in days 11-20, and the Reuters poll median for the full month (+96.8%, 27 Nov) implies roughly +89% for the last ten days.\n- Chips are half of exports (+294% in 1-20 November). DRAM contract prices are still rising, but more slowly (TrendForce: +10-15% in Q4, +5-10% in Q1 2027). NAND spot prices fell over 20% in November, and KIET's December outlook index for semiconductors dropped 20 points to 139. Last year chip shipments per day rose about 12% between early November and early December, a step this year may not match.\n- Non-chip exports are up about 36%, led by oil products (+92%) and ships (+85%), and oil rose again in late November.\n\n**What the other outcome needs.** A figure above +115% needs another step up in chip shipments, for example front-loading ahead of US chip tariffs. A figure below +75% needs a real break in memory shipments or a logistics disruption. Ten-day figures are noisy, and at this growth rate a 5% swing in shipments moves the answer by 10 points.\n\n**Forecast.** Median +94.5%; the 5-95% range is +72.5% to +115.5%.",
+  "posted_at": "2026-11-30T22:02:49Z",
+  "posted_as": "1%: 57, 5%: 72.5, 10%: 78.5, 25%: 87, 50%: 94.5, 75%: 102, 90%: 110, 95%: 115.5, 99%: 130",
+  "question_title": "What will South Korea's year-over-year export growth be for December 1–10, 2026, as reported by the Korea Customs Service?",
+  "question_url": "https://www.metaculus.com/questions/46848",
+  "tournaments": [
+    "minibench"
+  ]
+}
