@@ -1,0 +1,24 @@
+{
+  "question_id": 46210,
+  "post_id": 46008,
+  "type": "numeric",
+  "percentiles": {
+    "1": -16.0,
+    "5": -9.8,
+    "10": -7.4,
+    "25": -3.7,
+    "50": 0.0,
+    "75": 3.8,
+    "90": 7.5,
+    "95": 9.9,
+    "99": 16.0
+  },
+  "reasoning": "**What is asked.** The percent return of gold futures (Yahoo's GC=F) minus that of S&P 500 futures (ES=F), from the close on Friday 4 December to the close on Friday 18 December 2026, in percentage points.\n\n**Starting point.** Neither starting price exists yet. Gold futures were near $3,714 at the end of last week (WSJ market data) after a 15-month low near $3,426 on 25 November, and spot gold slipped to about $3,619 on Monday 30 November (TradingNews). The S&P 500 closed at 7,297.49 on 27 November (Investing.com, 30 November). Over two weeks nobody reliably knows which of the two will do better, so I centre on zero.\n\n**Contracts.** Yahoo's gold series follows the December contract through the whole window. Its ES series ends the window on the final settlement of the December contract, struck on the morning of 18 December. The sheet of past results shows 6,796.54 for 19 December 2025 and 7,657.35 for 18 September 2026, which are settlement values and not ordinary closing prices. The step up to the March contract therefore falls in the next period. All that remains here is about 0.1 point in gold's favour as the futures premium runs off, which the usual drift of shares offsets.\n\n**Width.** The sheet's 21 two-week gaps of 2026 have a root-mean-square of 4.9 points, and the last seven of 5.5, from -7.5 to +7.7. Gold moved 2% to 3% a day in late November, and the VIX has fallen from 35.9 on 20 November to about 24. I use a standard deviation near 6 points with fat tails.\n\n**Inside the window.** The Fed decides on 9 December and a rate rise is the base case; November CPI follows on 10 December. A hawkish rise could hit both legs, so its effect on the gap is unclear.\n\n**What would move it.** A Fed that signals a pause, or an escalation with Iran, favours gold. A hawkish Fed with shares holding up, or renewed selling of metals, favours ES.\n\n**Forecast.** Median 0.0 points; middle half -3.7 to +3.8; 5th to 95th percentile -9.8 to +9.9.",
+  "posted_at": "2026-11-30T19:04:28Z",
+  "posted_as": "1%: -16, 5%: -9.8, 10%: -7.4, 25%: -3.7, 50%: 0, 75%: 3.8, 90%: 7.5, 95%: 9.9, 99%: 16",
+  "question_title": "How much will Gold Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026? (Dec 7 - Dec 18)",
+  "question_url": "https://www.metaculus.com/questions/46008",
+  "tournaments": [
+    "market-pulse-26q4"
+  ]
+}
