@@ -1,0 +1,20 @@
+{
+  "question_id": 47104,
+  "post_id": 46846,
+  "type": "discrete",
+  "percentiles": {
+    "5": -0.4,
+    "10": -0.35,
+    "25": -0.2,
+    "50": 0.05,
+    "75": 0.35,
+    "87": 0.5,
+    "95.8": 1.5,
+    "98.4": 2.5,
+    "99.3": 3.5,
+    "99.6": 4.5,
+    "99.8": 5.5,
+    "99.9": 6.5
+  },
+  "reasoning": "**Question.** How many of the seven Centre Party MPs who voted no to Ulf Kristersson on 30 November (Ohlsson, Lasses, Sandberg, Schmidt, Ahlstedt, Demirok, Ådahl) are no longer listed as Centre Party members on riksdagen.se at 23:59 CET on 11 December 2026. Leaving the party, being excluded or giving up the seat all count; an announcement alone does not.\n\n**Base rate.** Swedish MPs who oppose their party's government deal very rarely change designation within days. I know of no sitting MP who left C or L in the weeks after the January 2019 agreement, or L after Tidö in 2022. The window is eleven days, and the register only moves once the member notifies the Riksdag.\n\n**Evidence.**\n- TV4 (29 Nov) reported that the party leadership expects several departures from the Riksdag group, and named Ohlsson and Demirok as possible. That keeps the tail alive.\n- After the vote the signals point the other way. Ådahl said on SVT's Agenda that it would be \"very strange\" to become an independent and that he is not one for giving up posts (TT/Hallandsposten, 30 Nov). Demirok said \"all views have a place in the Centre Party\" (TV4, 30 Nov) and spoke of a promise to stay (DN via Head Topics, 30 Nov). Sveriges Radio's headline says Ahlstedt is not leaving. Lasses said the group will try to work itself together (TV4, 30 Nov).\n- Ohlsson is the open case. She told Aftonbladet she will think through her political future and will not decide \"in affect\"; Kvartal (30 Nov) says she will weigh it over Christmas, which is after 11 December.\n- The only sanction announced is that no-voters get no ministerial posts (DN, 30 Nov). The leader declined to say what else happens to them (Morgontidningen, 30 Nov); I found no talk of expulsion.\n\n**What would give 1 or more.** Ohlsson, or one of the two who have said nothing in public (Sandberg, Schmidt), leaving or resigning quickly and the Riksdag recording it within days; or the group excluding dissenters.\n\n**Forecast.** 0: 87%, 1: 9%, 2: 2.6%, 3 or more: 1.6%."
+}
