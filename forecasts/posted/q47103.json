@@ -1,0 +1,27 @@
+{
+  "question_id": 47103,
+  "post_id": 46845,
+  "type": "numeric",
+  "percentiles": {
+    "0.5": 3.0,
+    "1": 5.0,
+    "5": 9.0,
+    "10": 11.3,
+    "25": 15.0,
+    "50": 19.5,
+    "75": 24.3,
+    "90": 29.0,
+    "95": 31.2,
+    "99": 33.2,
+    "99.5": 35.0,
+    "99.9": 45.0
+  },
+  "reasoning": "**Question.** California's D0–D4 percent area on the U.S. Drought Monitor map valid 8 December 2026 (released 10 December). Two weekly maps lie between the last known value and the answer.\n\n**Starting point.** 32.52% on the map valid 24 November (D0 28.8%, D1 3.7%), down from 72.12% on 10 November and 47.67% on 17 November. In a dry fortnight the figure barely moves; in a wet one it falls. A rise is close to impossible while storms keep arriving.\n\n**Where the dryness is left.** drought.gov county pages (valid 24 Nov) put the remaining moderate drought in the far north, mainly Siskiyou and Modoc, and none in the desert counties. Season-to-date rainfall through 29 Nov (ggweather.com) explains it: Montague 58% of normal, Mount Shasta City 57%, Alturas 50%, against 99–101% on the north coast, 112–119% at Redding and Red Bluff, and 99–187% at desert stations (Palmdale 99%, Barstow and Needles 114%). I could not see the map itself, so the split of the 28.8% D0 is my estimate: roughly 17–19 points in the north, the rest in the interior south.\n\n**What is coming.** A storm carrying a rare WPC high risk of flash flooding hits Southern California on 1–2 December: 2–4 inches on coasts and valleys, 4–8 in the mountains and about 1–2 inches in the deserts (NWS via CBS Los Angeles and Weatherboy, 30 Nov). The rain starts after the 1 December data cut-off, so it lands in the 8 December map and should clear most of the southern D0. The north was forecast 1–3 inches for 29–30 November (NWS Sacramento via YubaNet, 29 Nov), less east of the Cascades, and the 4–8 December outlook leans wet. The Siskiyou–Modoc core, at half of normal, should stay.\n\n**Other outcomes.** A value near 30 needs both weekly authors to hold the map despite the rain. A value under 10 needs the north coast and Shasta cleared as well.\n\n**Forecast.** Median 19.5%, 50% interval 15 to 24.3, 90% interval 9 to 31.2.",
+  "posted_at": "2026-11-30T21:08:12Z",
+  "posted_as": "0.5%: 3, 1%: 5, 5%: 9, 10%: 11.3, 25%: 15, 50%: 19.5, 75%: 24.3, 90%: 29, 95%: 31.2, 99%: 33.2, 99.5%: 35, 99.9%: 45",
+  "question_title": "What percentage of California's area will the U.S. Drought Monitor map released on December 10, 2026 show as abnormally dry or in drought (D0–D4)?",
+  "question_url": "https://www.metaculus.com/questions/46845",
+  "tournaments": [
+    "minibench"
+  ]
+}
