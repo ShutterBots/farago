@@ -1,8 +1,44 @@
 {
-  "generated_at": "2026-11-30T14:42:20Z",
+  "generated_at": "2026-11-30T15:42:14Z",
   "mode": "tournament",
-  "request_id": "20261130T144153Z-7231",
-  "questions": [],
+  "request_id": "20261130T154145Z-3541",
+  "questions": [
+    {
+      "question_id": 47030,
+      "post_id": 46773,
+      "type": "binary",
+      "tournament": "Seasonal tournament",
+      "title": "Will Avengers: Doomsday set the all-time domestic gross opening weekend record?",
+      "url": "https://www.metaculus.com/questions/46773",
+      "background": "[*Avengers: Doomsday*](https://en.wikipedia.org/wiki/Avengers:_Doomsday) is an upcoming Marvel Superhero movie and is intended to be the sequel to the highly successful *Avengers: Endgame*.\n\nSet to be released on December 18, 2026, the movie is widely expected to be one of the most successful movies of all time, with [ticket pre-sales](https://deadline.com/2026/09/avengers-doomsday-ticket-pre-sales-50-million-3-months-out-1237072759/) reaching \\$50 million over 3 months before release.\n\nThe current record, \\$360,091,572, is held by [*Spider-Man: Brand New Day*](https://www.boxofficemojo.com/release/rl2299756545), first released in the United States and Canada on July 31, 2026.\n\n`{\"format\": \"metac_reveal_and_close_in_period\", \"info\": {\"post_id\": 46720, \"question_id\": 46984}}`",
+      "resolution_criteria": "This question will resolve as **Yes** if [*Avengers: Doomsday*](https://www.boxofficemojo.com/title/tt21357150) earns >\\$360,091,572 in actual domestic box office gross during its opening weekend, according to Box Office Mojo.",
+      "fine_print": "If *Avengers: Doomsday* is not released before January 1, 2027, or if Box Office Mojo ceases to report the relevant data, this question will be **annulled**.\n\n***\nThis question's information (resolution criteria, fine print, background info, etc) is synced with an [original identical question](https://www.metaculus.com/questions/46720) which opened on 2026-11-23 18:00:00.",
+      "open_time": "2026-11-30T15:00:00Z",
+      "close_time": "2026-11-30T18:00:00Z",
+      "scheduled_resolution_time": "2026-12-21T00:00:00Z",
+      "deadline": "2026-11-30T18:00:00Z"
+    },
+    {
+      "question_id": 47029,
+      "post_id": 46772,
+      "type": "numeric",
+      "tournament": "Seasonal tournament",
+      "title": "What will Moderna's closing stock price be on December 31, 2026?",
+      "url": "https://www.metaculus.com/questions/46772",
+      "background": "[Moderna, Inc.](https://finance.yahoo.com/quote/MRNA/profile/), is an American pharmaceutical and biotechnology company, which provides messenger RNA medicines in the United States, Europe, and internationally. The company's respiratory vaccines include COVID, RSV, seasonal influenza, and pandemic influenza vaccine. The company also provides oncology therapeutics, such as cancer antigen therapy, and rare disease products, including cystic fibrosis. It has strategic alliances and collaborations with many organisations including the Institute for Life Changing Medicines, The Bill & Melinda Gates Foundation, and OpenAI.\n\nModerna reached an [all-time intraday high stock price of \\$493.76 in August 2021](https://www.cmcmarkets.com/en-au/opto/moderna-shares-surge-following-strong-earnings) due to its vaccine roll out during the COVID-19 pandemic. However, its stock price closed as low as \\$22.36 on November 20, 2025. Yet, in 2026, Moderna's fortunes have improved, [rising more than 600%](https://finance.yahoo.com/markets/stocks/articles/moderna-stock-surges-more-600-173348574.html). Many factors have contributed to the surge, including [trials that show the efficacy of its experimental vaccines on hantaviruses](https://qz.com/moderna-stock-hantavirus-vaccine-flu-trial-051126) and [trials that show its personalized mRNA cancer vaccine](https://www.science.org/content/blog-post/merck-moderna-results) may reduce the recurrence or spread of melanoma cancer. [Moderna's stock price](https://finance.yahoo.com/quote/MRNA/history/) had an intraday high of \\$280.80 on November 9, 2026, but has since dropped closer to \\$200.00.\n\n`{\"format\": \"metac_reveal_and_close_in_period\", \"info\": {\"post_id\": 46733, \"question_id\": 46991}}`",
+      "resolution_criteria": "This question will resolve as the share price of Moderna stock on December 31, 2026, at the close of regular trading.\n\n[Yahoo Finance](https://finance.yahoo.com/quote/MRNA/) will be the primary resolution source; if Yahoo Finance is unavailable or found to be unreliable, another source may be used.",
+      "fine_print": "If there is no regular trading session for U.S. stocks on that date including for Moderna, then the question resolves as the most recent closing price before then.\n\n***\nThis question's information (resolution criteria, fine print, background info, etc) is synced with an [original identical question](https://www.metaculus.com/questions/46733) which opened on 2026-11-23 18:00:00.",
+      "open_time": "2026-11-30T15:00:00Z",
+      "close_time": "2026-11-30T18:00:00Z",
+      "scheduled_resolution_time": "2027-01-02T17:00:00Z",
+      "unit": "$",
+      "lower_bound": 150.0,
+      "upper_bound": 300.0,
+      "open_lower_bound": true,
+      "open_upper_bound": true,
+      "deadline": "2026-11-30T18:00:00Z"
+    }
+  ],
   "skipped": [],
   "errors": [],
   "kept_up_to_date": {
