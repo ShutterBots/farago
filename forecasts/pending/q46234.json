@@ -1,0 +1,17 @@
+{
+  "question_id": 46234,
+  "post_id": 46013,
+  "type": "numeric",
+  "percentiles": {
+    "1": -24.0,
+    "5": -16.2,
+    "10": -12.5,
+    "25": -6.7,
+    "50": -0.3,
+    "75": 6.2,
+    "90": 12.8,
+    "95": 17.4,
+    "99": 28.5
+  },
+  "reasoning": "**What is asked.** Nvidia's percent price return minus Microsoft's, from the close on Friday 4 December to the close on Friday 18 December 2026 (Yahoo Finance), in percentage points.\n\n**Starting point.** Neither starting price exists yet. Nvidia closed at $150.49 on 27 November and traded near $149.80 on Monday 30 November; Microsoft closed at $492.85. Nobody reliably knows which of two large shares will do better over two weeks, so the centre is close to zero. I put the median at -0.3 because Nvidia's wider swings place its typical return slightly below its average.\n\n**Width.** This is the hard part. Nvidia fell 14% on 20 November and rose 31.5% on 23 November, when Jensen Huang was reinstated as chief executive, then lost 5.9% and 3.9% in the next two sessions. Its options on 27 November priced a move of 9.4% by 4 December and 11.9% by 11 December (techi.com, from Nasdaq's option chain). By my arithmetic that is a standard deviation of about 9% for the week of 7 December alone and about 12% for the two weeks. In 2026 as a whole the two-week figure was nearer 8%. Microsoft moves about half as much and shares part of the movement. Mixing a calming, an elevated and a crisis case gives the gap a standard deviation of about 10.5 points with fat tails.\n\n**Inside the window.** Broadcom's results and the Fed decision on 9 December, CPI on 10 December, Oracle and Micron the week after. For Nvidia itself: the SEC and Justice Department inquiries, the board's own investigation, S&P's negative credit watch of 25 November, possible tighter export rules, and the quarterly report due on 4 December, which had not been filed by 29 November (techi.com).\n\n**What would move it.** A late or qualified filing, charges or new export limits could cost Nvidia 15% or more against Microsoft. The end of an inquiry, or strong orders reported by Broadcom and Micron, could add as much.\n\n**Forecast.** Median -0.3 points; middle half -6.7 to +6.2; 5th to 95th percentile -16.2 to +17.4."
+}

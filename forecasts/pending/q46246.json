@@ -1,0 +1,18 @@
+{
+  "question_id": 46246,
+  "post_id": 46015,
+  "type": "numeric",
+  "percentiles": {
+    "0.5": 17.4,
+    "1": 18.0,
+    "5": 19.6,
+    "10": 20.6,
+    "25": 22.3,
+    "50": 24.5,
+    "75": 28.0,
+    "90": 33.5,
+    "95": 38.0,
+    "99": 51.0
+  },
+  "reasoning": "**What is asked.** The highest intraday VIX value (the Cboe daily HIGH) across the ten sessions from Monday 7 December to Friday 18 December 2026.\n\n**Starting point.** The VIX closed at 23.81 on Friday 27 November, down from 28.29 on Wednesday and from 35.89 on 20 November, the day it traded above 40 (Saxo options brief, 30 November). On Monday 30 November it stood at 23.12 at 9:31 a.m. ET and slipped further by midday (Investing.com). VIX futures were flat early on Monday, with December at 22.50 and January at 22.51 (Saxo), so the market expects about 22 in mid-December and no quick return to the teens.\n\n**How I get the range.** The window opens in a week. I first allow for where the VIX will stand on 4 December: about 21, most likely between 18 and 28. Over ten sessions the intraday peak typically ends 10% to 20% above the starting close, and much further when something breaks. A simulation with fat-tailed daily moves from today's level gives a median peak near 25; I shade it down a little because the VIX is still falling.\n\n**Inside the window.** The Fed decision on 9 December, with a quarter-point hike about 96% priced (Polymarket, 30 November); November CPI on 10 December; Broadcom's results on 9 December, then Oracle and Micron the week after; a Bank of Japan decision and the quarterly options expiry on 18 December. The S&P 500's 20-day realised volatility is still 31.7 (Saxo), and the inquiries into Nvidia remain open.\n\n**What would give the other outcomes.** A peak below 20 needs the Nvidia hearings on 1 and 3 December and the jobs report on 4 December to pass quietly, and the Fed to spring no surprise. A peak above 38, which I put near 5%, needs a second wave of forced selling like the one on 20 November.\n\n**Forecast.** Median 24.5; middle half 22.3 to 28.0; 5th to 95th percentile 19.6 to 38."
+}
