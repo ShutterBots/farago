@@ -1,0 +1,26 @@
+{
+  "question_id": 47111,
+  "post_id": 46853,
+  "type": "discrete",
+  "percentiles": {
+    "0.5": 15,
+    "1": 21,
+    "5": 36,
+    "10": 44,
+    "25": 59,
+    "50": 76,
+    "75": 94,
+    "90": 111,
+    "95": 122,
+    "99": 146,
+    "99.5": 157
+  },
+  "reasoning": "**Question.** The estimated international sunspot number (EISN) for 10 December 2026, as printed in the SIDC daily bulletin issued on 11 December. Later revisions do not count.\n\n**Starting point.** The latest bulletin (30 November, 12:30 UT) gives an EISN of 54 for 29 November and 53 at mid-day on 30 November. Monthly levels on this scale are about 54 for October and 71 to 74 for November (SILSO file, solen.info), so a typical day sits near 65. Ten days replaces the visible disk almost entirely: NOAA's region summary for 30 November puts all three numbered regions (4583, 4584, 4585) at Carrington longitudes 181 to 258, at or beyond the west limb by 10 December. The answer depends on longitudes that are on the far side today.\n\n**Evidence.**\n- Recurrence: the disk of 10 December is the disk of 13 November, when NOAA's sunspot number was 118 (115 to 121 on 12 to 14 November), and of 16 to 17 October, when the EISN was 71 to 80. This side was the active one in both rotations, while the opposite side fell to the 20s and 30s.\n- Decay: the complex that left the disk on 18 to 19 November (old regions 4576 and 4578, due back on 1 to 3 December) has had two weeks to shrink, and the large flaring region of early November appears to have returned as the modest region 4584 (area 90). An eruption behind the east limb on 30 November shows something is still alive there.\n- Forecasters: NOAA's 27-day outlook of 30 November has the 10.7 cm flux at 110 on 10 December, against 119 one rotation earlier and 102 now. November days with flux near 110 had sunspot numbers of roughly 60 to 85.\n\n**Other outcomes.** Below 40 needs the active side to have died out on the far side. Above 120 needs new flux emergence like that of 4 to 8 November.\n\n**Forecast.** Median 76, 50% interval 59 to 94, 90% interval 36 to 122, with thin tails down to the high teens and up past 150.",
+  "posted_at": "2026-12-01T01:04:28Z",
+  "posted_as": "0.5%: 15, 1%: 21, 5%: 36, 10%: 44, 25%: 59, 50%: 76, 75%: 94, 90%: 111, 95%: 122, 99%: 146, 99.5%: 157",
+  "question_title": "What will the daily international sunspot number be for 10 December 2026?",
+  "question_url": "https://www.metaculus.com/questions/46853",
+  "tournaments": [
+    "minibench"
+  ]
+}

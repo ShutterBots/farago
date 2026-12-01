@@ -1,0 +1,14 @@
+{
+  "question_id": 47112,
+  "post_id": 46854,
+  "type": "binary",
+  "probability": 0.39,
+  "reasoning": "**Question.** Will New England beat Minnesota at Gillette Stadium on Thursday 10 December 2026 (Week 14)? A Vikings win or a tie is No.\n\n**Starting point.** Home teams win about 55% of NFL games, but team strength matters more. The widely quoted line of Patriots -4.5 to -5.5 (about 66%) is stale: the page carrying it was last updated on 24 November (sportsbrackets.net), 4for4's lookahead board of 29 November shows this game as TBD, eDraft shows no line, TeamRankings flags its number as stale or off the board, and Kalshi has not listed the game.\n\n**Evidence.**\n- Current prices on the Patriots say something different. For Sunday's Week 13 game they are 10 to 10.5-point home underdogs to 10-1 Buffalo (DraftKings via ESPN and bet365 via Fox Sports, 30 November; moneyline about +425). A team getting 10 at home from the league's best is unlikely to be laying 4.5 to an 8-3 opponent four days later.\n- Minnesota is laying 5.5 at home to Carolina the same day and closed at -6.5 against Atlanta last week. Chaining these lines puts the Vikings roughly 4 to 6 points better than a Patriots team led by Tommy DeVito on a neutral field. That is Minnesota favoured by about 3 to 4 in Foxborough, or roughly 36% to 38% for New England.\n- Drake Maye is out at least until the end of the season (MassLive, 30 November) and Daniel Jones is reported to be signing elsewhere. Minnesota's defence leads the league with 41 sacks. DeVito did play well in the 35-10 win at the Chargers, and one public power-rating model (30 November) has the game as a coin flip, which keeps me from going lower.\n\n**What Yes needs.** DeVito repeating his Chargers game against a far better pass rush, or a Vikings offence ranked 29th in yards stalling on a short road week. Both teams play on Sunday, so injuries could still move this.\n\n**Forecast: 39% that the Patriots win.**",
+  "posted_at": "2026-12-01T01:04:28Z",
+  "posted_as": "39.0%",
+  "question_title": "Will the New England Patriots beat the Minnesota Vikings in their Week 14 game on December 10, 2026?",
+  "question_url": "https://www.metaculus.com/questions/46854",
+  "tournaments": [
+    "minibench"
+  ]
+}

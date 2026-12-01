@@ -1,0 +1,14 @@
+{
+  "question_id": 47110,
+  "post_id": 46852,
+  "type": "binary",
+  "probability": 0.24,
+  "reasoning": "**Question.** Will Integris Medtech's official NSE closing price on its listing day (scheduled for 11 December 2026) be above ₹540, that is, more than 14.2% over the ₹473 top of the IPO band? Exactly ₹540 is No.\n\n**Starting point.** A first-day close that far above the issue price is the minority outcome for Indian mainboard IPOs. Of 100 mainboard listings in FY2026-27, 74 listed with any gain at all (ipoplatform counters), and the latest ones were tepid: Mafatlal Industries +5.3% on 30 November (Business Standard), Crystal Crop +2.2%, Mahanadi Coalfields -1.5%, Bombay Coated +11.0% (InvestorGain, ipomarket). I put the unconditional chance of a close more than 14% up near 30%.\n\n**Evidence.**\n- Grey market: InvestorGain's premium opened around ₹80 to ₹103 on 30 November and slid through the day to ₹45 (9.5%, implied listing about ₹518) by 11:37 pm IST; ipoindex showed ₹53 (11.2%). That is already below the ₹51 to ₹90 range the threshold was set against, and the direction is down, ten days before listing and before any subscription figures.\n- Valuation: about ₹5,720 crore at ₹473 on roughly 12.1 crore post-issue shares. FY26 profit of ₹291.6 crore includes a one-off gain; on adjusted profit of about ₹122 crore the P/E is near 47, level with Poly Medicure (about 52) and above Laxmi Dental (about 36), with return on net worth of 7.5% (Equity Research India, 30 November). Reviewers are lukewarm: 3/5 from InvestorGain, 'wait for pricing' from Chanakya Ni Pothi. Nearly half the issue is a sale by the private-equity promoter.\n- Competition for money: Encube Ethicals (₹2,831 crore, premium about 25%) is open the same week.\n\n**What Yes needs.** A strong institutional book, roughly 50 times or more, that lifts the premium back above ₹70 and holds through the first session. A supportive market (Nifty near 26,150 after a 2.1% rise on 30 November) and the scarcity of listed medical-device companies make that possible; I give that path about one chance in six, plus a smaller share from a middling book that happens to close strong.\n\n**Forecast: 24% Yes.**",
+  "posted_at": "2026-12-01T01:04:28Z",
+  "posted_as": "24.0%",
+  "question_title": "Will Integris Medtech's shares close above ₹540 on their NSE listing day (11 December 2026)?",
+  "question_url": "https://www.metaculus.com/questions/46852",
+  "tournaments": [
+    "minibench"
+  ]
+}
