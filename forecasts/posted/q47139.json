@@ -1,0 +1,14 @@
+{
+  "question_id": 47139,
+  "post_id": 46881,
+  "type": "binary",
+  "probability": 0.08,
+  "reasoning": "**Question.** Whether, by 23:59 UTC on 11 December 2026, a named official or official channel of the US, Ukraine, Russia or a European government has announced a specific calendar date, no later than 31 December, for a new round of talks with all four of the US, Ukraine, Russia and a European party at the table. A period such as \"before Christmas\" does not count, and neither does a trilateral round.\n\n**Starting point.** No date exists today and ten days remain. Earlier rounds were announced one to seven days before they began (the 4-5 February round on 1 February, the 10-11 November round on 3 November). A Yes therefore needs a round planned for roughly 8-18 December to be fixed and made public within days. This process has a record of slipping: a round \"expected in March\" took until November.\n\n**Evidence.**\n- Davyd Arakhamia of Ukraine's negotiating team said on 30 November that European and Russian representatives will first hold an online meeting, \"no earlier than next week\" and with no clear date, and that the date of the Abu Dhabi round will be set only afterwards (Kyiv Post, UNITED24 Media and Nasha Niva, 30 November).\n- Moscow has not accepted a European seat on the record. Peskov said on 24 November that Moscow does not see what Europe would contribute and that no date was set (RBC-Ukraine, citing TASS). On 30 November he said there were no specific agreements on timing.\n- Pressure for speed is real. Zelensky said on 21 November that Washington wants a round by 25 December, and Kyiv says it is ready at once.\n\n**Path to Yes.** The Europe-Russia call has to happen in the week of 7 December (about 35%), a date for the main round has to be agreed and announced by 11 December (about 30% given that), and the announcement has to describe Europeans as participants and not as observers on the sidelines (about 65%). That gives about 7%, plus a little for Washington or Kyiv naming a date without waiting for the call.\n\n**Forecast.** 8%.",
+  "posted_at": "2026-12-01T09:59:12Z",
+  "posted_as": "8.0%",
+  "question_title": "By December 11, 2026, will a new four-way (US–Ukraine–Russia–Europe) round of Ukraine peace talks have been publicly given a specific start date on or before December 31, 2026?",
+  "question_url": "https://www.metaculus.com/questions/46881",
+  "tournaments": [
+    "minibench"
+  ]
+}
