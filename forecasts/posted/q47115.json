@@ -1,0 +1,24 @@
+{
+  "question_id": 47115,
+  "post_id": 46857,
+  "type": "numeric",
+  "percentiles": {
+    "1": 715,
+    "5": 800,
+    "10": 842,
+    "25": 910,
+    "50": 980,
+    "75": 1060,
+    "90": 1150,
+    "95": 1210,
+    "99": 1340
+  },
+  "reasoning": "**Question.** The closing value (Cierre) of Rava Bursátil's riesgo país series for Friday 11 December 2026, in basis points.\n\n**Starting point.** Rava's November table shows a close of 985 bp on 30 November 2026 (open 960, low 904, high 985), up 2.6% on the day after an early rally reversed. Ámbito and other outlets report the same 985 close. Nine New York sessions remain before the target close. BYMA is shut on 7 and 8 December, but the JP Morgan index keeps moving on those days.\n\n**How far it travels.** This is an unusually violent stretch. Rava's November closes ran 805, 939, 829, 1,094, 960 and 985 at the turning points; the daily log changes have a root mean square of about 5.4%, with single-day moves of +14.9% (20 November) and -10.0% (27 November). Volatility that high usually fades but does not vanish within two weeks, so I assume about 4% a day on average, roughly 12% over nine sessions, with fatter tails than a bell curve.\n\n**Scheduled or pending.** The IMF board vote on the third review of the Extended Fund Facility (about US$900m; no date published as of 30 November), the financing of the US$4.37bn of bond payments due in January 2027 that Caputo outlined last week, the 2027 Budget and the suspension of the PASO primaries in Congress, and the US data calendar that drives global risk appetite. Most of this is known and should already be in the price, so I centre on the last close with only a slight lean lower.\n\n**The other outcomes.** A clean IMF approval plus a credible January financing package could pull the spread back toward 850. A stumble on either, or another global risk-off leg, would retest 1,100 to 1,200 quickly, as 19-20 November showed.\n\n**Forecast.** Median 980 bp; 25th to 75th percentile 910 to 1,060; 5th to 95th 800 to 1,210, with about 6% above the 1,200 bound.",
+  "posted_at": "2026-12-01T02:51:34Z",
+  "posted_as": "1%: 715, 5%: 800, 10%: 842, 25%: 910, 50%: 980, 75%: 1,060, 90%: 1,150, 95%: 1,210, 99%: 1,340",
+  "question_title": "What will Argentina's riesgo país (JP Morgan EMBI spread) close at on December 11, 2026, according to Rava Bursátil?",
+  "question_url": "https://www.metaculus.com/questions/46857",
+  "tournaments": [
+    "minibench"
+  ]
+}
