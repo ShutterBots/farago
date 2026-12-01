@@ -1,0 +1,19 @@
+{
+ "question_id": 47144,
+ "post_id": 46886,
+ "type": "discrete",
+ "percentiles": {
+  "0.5": 1.62,
+  "1": 1.86,
+  "5": 2.71,
+  "10": 3.11,
+  "25": 3.91,
+  "50": 4.86,
+  "75": 5.82,
+  "90": 6.61,
+  "95": 7.24,
+  "99": 8.3,
+  "99.5": 8.55
+ },
+ "reasoning": "**What is asked.** The number of companies Nasdaq lists as removed when it announces the December 2026 annual reconstitution of the Nasdaq-100, expected after the close on 11 December. Removals attributed to a separate merger do not count.\n\n**Starting point.** December removed 6 companies in 2025, 3 in 2024 and 6 in 2023. Since 1 May 2026, though, members ranked outside the top 125 are removed every quarter, and five went that way on 22 June, so December has less to clear. Under the methodology the count is: members ranked below 125 at the 30 November close, plus members ranked 101-125 that were already outside the top 100 at the last reconstitution, with a floor set by non-members ranked in the top 75.\n\n**Evidence.**\n- Below 125: Alnylam (about $22bn against a cut line near $27.5bn) goes. CoreWeave closed 30 November near $27.0bn, just under the line, and Nebius near $27.9bn, just over it (IBD projection, 28 Nov; TokenPost, 1 Dec). Sources disagree on the line by several percent, so I put CoreWeave at 75% and Nebius at 45%. Axon (about $29.6bn; ORTEX, 28 Nov) and Copart are protected unless the line is higher than IBD has it.\n- Unprotected: DexCom (about $31bn), Microchip (about $34bn) and Old Dominion (about $36bn) were, by my reconstruction, kept only by the buffer in December 2025, so each now needs a top-100 rank. ORTEX has Old Dominion 3.8% under that line with a 60% removal probability; the other two sit further below. I use 90%, 80% and 58%.\n- The additions side agrees: Anthropic, GM and Hilton near-certain, Kimberly-Clark likely, then Medline, eBay and Natera depending on how many leave (IBD as relayed by Longbridge and KuCoin, 29-30 Nov).\n\n**What would change it.** A lower cut line keeps both neoclouds and gives three or four; a higher one, or a top-100 line above GE HealthCare, gives six or seven. Public market caps differ from Nasdaq's share counts by a few percent, which is as wide as these margins.\n\n**Forecast.** About 2% for two, 12% for three, 25% for four, 29% for five, 21% for six and 11% for seven or more. Median five."
+}
