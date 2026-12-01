@@ -1,0 +1,30 @@
+{
+  "question_id": 47135,
+  "post_id": 46877,
+  "type": "numeric",
+  "percentiles": {
+    "0.5": 1603,
+    "1": 1620,
+    "2.5": 1631,
+    "5": 1641,
+    "10": 1654,
+    "25": 1675,
+    "40": 1688,
+    "50": 1695,
+    "60": 1702,
+    "75": 1718,
+    "90": 1748,
+    "95": 1769,
+    "97.5": 1796,
+    "99": 1832,
+    "99.5": 1866
+  },
+  "reasoning": "**Question.** The dólar blue sell price that Rava Bursátil records as the \"Cierre\" for Friday 11 December 2026, in pesos per dollar.\n\n**Starting point.** Rava's table shows closes of 1,710 on 25 November, 1,700 on the 26th and 1,695 on the 27th. For Monday 30 November the trackers split: dolarhistorico.com, Ámbito's overnight note and Canal 26 have the blue ending unchanged at 1,695 after an intraday dip, while El Cronista, El Litoral and El Destape report 1,680. Rava's row for the 30th was not yet final. I take 1,690 to 1,695 as the level. Seven sessions remain: 7 and 8 December are non-trading days.\n\n**How far it travels.** Rava's daily closes for the past year give 254 eleven-day windows. The middle half of the changes ran from -0.7% to +1.3%, the 5th to 95th percentile from -2.3% to +3.4%, and the largest rise was the 8% of 13 to 24 November. Daily moves over the last ten sessions were about twice the yearly norm (1.1% against 0.6%, root mean square), so I widen the historical spread by about a third.\n\n**Evidence on direction.** It is mixed. A3 futures closed 30 November at 1,643 for December against a wholesale rate of 1,610 (Diario Río Negro), implying a slow upward crawl of the official rate, and economists quoted by Ámbito expect 1,650 to 1,670 by year-end. Against that, the blue already sits about 2% above the MEP and 4% above the Banco Nación rate, the run stalled after 25 November, the IMF board is due to vote on a US$900 million disbursement in early December, and the central bank bought US$112 million on the 30th. I centre on the current level.\n\n**Other outcomes.** A close above 1,770 needs a new wave of hedging demand like that of 16 to 25 November, with country risk at 985 bp and US$4.4 billion of January maturities as the trigger. A close below 1,640 needs the November run to unwind after IMF approval and year-end peso demand.\n\n**Forecast.** Median 1,695; 25th to 75th percentile 1,675 to 1,718; 5th to 95th 1,641 to 1,769.",
+  "posted_at": "2026-12-01T07:58:34Z",
+  "posted_as": "0.5%: 1,603, 1%: 1,620, 2.5%: 1,631, 5%: 1,641, 10%: 1,654, 25%: 1,675, 40%: 1,688, 50%: 1,695, 60%: 1,702, 75%: 1,718, 90%: 1,748, 95%: 1,769, 97.5%: 1,796, 99%: 1,832, 99.5%: 1,866",
+  "question_title": "What will Argentina's dólar blue sell rate be on December 11, 2026?",
+  "question_url": "https://www.metaculus.com/questions/46877",
+  "tournaments": [
+    "minibench"
+  ]
+}
