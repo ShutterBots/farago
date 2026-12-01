@@ -1,29 +1,8 @@
 {
-  "generated_at": "2026-12-01T03:42:01Z",
+  "generated_at": "2026-12-01T04:00:47Z",
   "mode": "tournament",
   "request_id": "20261201T034136Z-7479",
   "questions": [
-    {
-      "question_id": 47121,
-      "post_id": 46863,
-      "type": "multiple_choice",
-      "tournament": "MiniBench",
-      "title": "What will be the highest planetary K index (Kp) recorded on 10 December 2026 (UTC)?",
-      "url": "https://www.metaculus.com/questions/46863",
-      "background": "The planetary K index (Kp) is a 3-hourly quasi-logarithmic measure of global geomagnetic disturbance, derived from magnetometer data at 13 observatories and reported in thirds of a unit on a 0-9 scale (https://www.swpc.noaa.gov/products/planetary-k-index; https://www.gfz-potsdam.de/en/kp-index). Kp 4 is described as \"active\", Kp 5 is NOAA's G1 (minor) geomagnetic storm threshold, and G2-G5 correspond to Kp 6-9.\n\nAs of 30 November 2026 the Sun is in the declining phase of Solar Cycle 25. SWPC's Solar and Geophysical Activity Summary for 29 November 2026 (issued 30 November 02:45 UTC) reported a 10.7 cm radio flux of 102 sfu, a sunspot number of 52, and planetary 3-hour K-indices of 3 4 2 2 3 3 1 (final interval still pending) - mostly quiet to unsettled. The UK Met Office space weather forecast describes solar activity as \"very low\", with three small, magnetically simple sunspot regions and no Earth-directed CMEs, while SIDC's 29 November ursigram called for C-class flares at most and \"active conditions expected (A>=20 or K=4)\". Spaceweather.com/NOAA flare probabilities are 5% for M-class and 1% for X-class.\n\nGeomagnetic activity at this phase of the cycle is dominated by recurrent coronal-hole high-speed streams (CH HSSs): SWPC's 3-day outlook attributed recent active and G1 periods to \"multiple, recurrent CH HSSs\", and the most recent geomagnetic storm was a G1 (Kp 5) event on 19 November 2026. Over 23-30 November 2026 SWPC's Kp feed contains no storm-level values, peaking at 4.67. Because coronal-hole streams recur with the roughly 27-day solar rotation, SWPC's 27-day outlook of geomagnetic indices typically re-flags the days on which an earlier stream should return; a stream that reached Earth in mid-November would be expected back around 10-11 December, which is why this single day is genuinely uncertain rather than a foregone conclusion.\n\nBase rates in current conditions are roughly one to two Kp>=5 (G1) days per month, with \"active\" Kp>=4 days occurring a few times per month. A single day's maximum Kp therefore usually lands between about 2.67 and 4.67, with a storm-level day a real but minority possibility.\n\nNOAA SWPC publishes Kp for each 3-hour interval with time tags at 00:00, 03:00, ..., 21:00 UTC, both on its Planetary K-index page and in the machine-readable feed used above; estimated values appear within roughly an hour of an interval's end, and the feed retains about a week of history, so all eight intervals of 10 December 2026 are available for checking from 11 December 2026 onward. The daily Solar and Geophysical Activity Summary (issued 02:45 UTC) also lists that day's planetary 3-hour K-indices, occasionally with the final interval still marked as pending.\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.6.1\", \"rating\": {\"quality\": 3, \"ambiguity\": 3, \"resolvability\": 4, \"passes\": true}}}`",
-      "resolution_criteria": "This question resolves using the NOAA SWPC planetary K-index (Kp) data at https://services.swpc.noaa.gov/products/noaa-planetary-k-index.json as displayed at 12:00 UTC on 11 December 2026, specifically the eight entries whose time tags are 2026-12-10 00:00, 03:00, 06:00, 09:00, 12:00, 15:00, 18:00 and 21:00 UTC (each time tag marks the start of that 3-hour interval). The highest Kp value among these eight entries selects exactly one option: 2.67 or lower selects \"Kp 2.67 or lower\"; 3.00, 3.33 or 3.67 selects \"Kp 3.00, 3.33 or 3.67\"; 4.00, 4.33 or 4.67 selects \"Kp 4.00, 4.33 or 4.67\"; and 5.00 or higher selects \"Kp 5.00 or higher\". Estimated/preliminary values count, and later reprocessing or revision of the Kp series does not change the resolution. If that feed no longer lists the 10 December 2026 intervals at resolution time, the planetary 3-hour K-indices printed for 10 December 2026 in the NOAA SWPC Solar and Geophysical Activity Summary (https://www.swpc.noaa.gov/products/solar-and-geophysical-activity-summary) will be used, with each printed whole-number index mapped to the option containing that value (e.g. 4 -> \"Kp 4.00, 4.33 or 4.67\"; 5 -> \"Kp 5.00 or higher\"), or else [credible sources](https://www.metaculus.com/faq/#definitions).",
-      "fine_print": "Kp is reported on a discrete scale in thirds of a unit (0.00, 0.33, 0.67, 1.00, ... 9.00), so exactly one option applies to any reported daily maximum. If fewer than eight intervals for 10 December 2026 are available from every listed source, the highest value among the available intervals resolves the question.",
-      "open_time": "2026-12-01T02:58:34Z",
-      "close_time": "2026-12-01T05:58:34Z",
-      "scheduled_resolution_time": "2026-12-11T12:00:00Z",
-      "options": [
-        "Kp 2.67 or lower",
-        "Kp 3.00, 3.33 or 3.67",
-        "Kp 4.00, 4.33 or 4.67",
-        "Kp 5.00 or higher"
-      ],
-      "deadline": "2026-12-01T05:58:34Z"
-    },
     {
       "question_id": 47023,
       "post_id": 46766,
@@ -65,6 +44,42 @@
       "open_upper_bound": true,
       "step": 1.0,
       "deadline": "2026-12-01T06:33:34Z"
+    },
+    {
+      "question_id": 47125,
+      "post_id": 46867,
+      "type": "discrete",
+      "tournament": "MiniBench",
+      "title": "What will the ONS's first estimate of month-on-month UK GDP growth be for October 2026?",
+      "url": "https://www.metaculus.com/questions/46867",
+      "background": "The ONS publishes a first estimate of monthly UK GDP roughly six weeks after the end of each month; the October 2026 edition is scheduled for 11 December 2026 at 07:00 UK time and will be released alongside the Index of Services for October. This print is the first hard data on how the economy performed at the start of the fourth quarter.\n\nRecent path: UK GDP grew 0.7% in Q3 2026 (July–September), following 0.5% in Q2 — three consecutive quarters of growth of at least 0.5% — leaving GDP 1.9% higher than a year earlier (ONS, 12 November 2026). Monthly growth was 0.4% in July, 0.0% in August (revised down from 0.1%) and 0.2% in September, when services rose 0.2%, production 0.3% and construction 0.8%. Over the three months to September, GDP rose 0.7%, with services +0.9%, production +0.1% and construction −0.7%.\n\nMomentum indicators point to continued expansion: the S&P Global flash UK PMI output index was 52.3 in November (52.9 in October), a pace the survey compiler says is consistent with roughly 0.6% quarterly GDP growth in Q4. The backdrop is an energy shock from the Middle East conflict, now in its ninth month: the Bank of England's MPC voted 8–1 on 4 November 2026 to raise Bank Rate by 25bp to 4.00% (one member preferred 50bp), citing continued increases in global energy prices, and HM Treasury's November 2026 compilation of independent forecasts has CPI at 3.7% in Q4 2026 (range 3.3–4.0%) and 2026 GDP growth at 1.5% (range 1.0–1.7%).\n\nMonthly GDP is volatile and first estimates are routinely revised, so the October print is genuinely uncertain; the figures above (0.0% to 0.4% across July–September) indicate the recent range of monthly outcomes. Resolution uses the first published figure, which appears in the bulletin's main points and accompanying monthly GDP table.\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.6.1\", \"rating\": {\"quality\": 3, \"ambiguity\": 4, \"resolvability\": 4, \"passes\": true}}}`",
+      "resolution_criteria": "This question resolves based on the Office for National Statistics (ONS) bulletin \"GDP monthly estimate, UK: October 2026\", scheduled for release at 07:00 UK time on 11 December 2026 (https://www.ons.gov.uk/releases/gdpmonthlyestimateukoctober2026). The resolved value is the headline month-on-month real GDP growth rate for October 2026, expressed in per cent, as stated in the bulletin's \"Main points\" section (for example, if the bulletin states \"Monthly GDP grew by 0.2% in October 2026\", the question resolves as 0.2). Only this first publication is used; later revisions to the October 2026 figure do not change the answer. If the ONS postpones the release, the question resolves when the October 2026 monthly estimate is first published.",
+      "fine_print": "If the bulletin describes October 2026 GDP as \"flat\", \"unchanged\", or showing \"no growth\", the question resolves as 0.0. If the ONS publishes the October 2026 figure only as part of a later combined release, that first-published figure is used.",
+      "open_time": "2026-12-01T03:45:56Z",
+      "close_time": "2026-12-01T06:45:56Z",
+      "scheduled_resolution_time": "2026-12-11T09:00:00Z",
+      "unit": "%",
+      "lower_bound": -0.4,
+      "upper_bound": 0.6000000000000002,
+      "open_lower_bound": true,
+      "open_upper_bound": true,
+      "step": 0.1,
+      "deadline": "2026-12-01T06:45:56Z"
+    },
+    {
+      "question_id": 47127,
+      "post_id": 46869,
+      "type": "binary",
+      "tournament": "MiniBench",
+      "title": "Will Swara Baby Products close above ₹111 per share on the NSE on December 11, 2026?",
+      "url": "https://www.metaculus.com/questions/46869",
+      "background": "Swara Baby Products Limited is an Indore, Madhya Pradesh-based manufacturer of baby hygiene and personal-care products (diapers, wipes and infant-care essentials) and is backed by FirstCry. Revenue from operations grew from ₹749.96 crore in FY2024 to ₹1,163.90 crore in FY2026, with an EBITDA margin of about 12.7%.\n\nIts ₹799.88 crore initial public offering comprises a fresh issue of up to ₹499.88 crore and an offer for sale of up to ₹300 crore by two promoter selling shareholders, at a price band of ₹105–111 per share (face value ₹2). The issue opens 2 December 2026 and closes 4 December 2026, with anchor bidding on 1 December, basis of allotment on 7 December, credit of shares around 8 December and listing on both BSE and NSE on 9 December 2026; NSE is the designated exchange and JM Financial is the lead manager. One lot is 135 shares (₹14,985 at the upper band); 50% of the issue is reserved for QIBs, 15% for non-institutional investors and 35% for retail. Fresh-issue proceeds are earmarked for a new manufacturing unit in Madhya Pradesh and for debt repayment.\n\nAs of 30 November 2026 the grey market premium is roughly ₹1–2 per share (+1% to +1.4% over ₹111), implying an expected listing price of about ₹112–113, i.e. an essentially flat debut; GMP has drifted down from ₹7 shortly after the price band was announced on 27 November.\n\nThe question concerns the closing price at the end of the second full trading session after listing: listing is Wednesday 9 December, and Thursday 10 December and Friday 11 December 2026 are normal trading days (the next exchange holiday is 25 December). Recent base rates are mixed: 2026 mainboard IPOs have averaged roughly +14.5% listing-day gains, yet studies of aftermarket retention find a large share of 2026 IPOs trading below their issue price after listing (one study of 1,264 IPOs puts about 51% below issue price at last observation, with the median gain falling from +8.99% at listing to −1.94%). Research that should move a forecast includes final subscription figures by investor category, the anchor-investor book (announced 1 December), the GMP trend through the bidding period, and the tone of the small-cap IPO market in the run-up to listing. Resolution is based on the exchange-reported closing price for 11 December 2026, measured against the ₹111 upper price band.\n\n`{\"format\": \"llm_question\", \"info\": {\"sdk_version\": \"0.6.1\", \"rating\": {\"quality\": 3, \"ambiguity\": 4, \"resolvability\": 4, \"passes\": true}}}`",
+      "resolution_criteria": "This question resolves YES if the official closing price of Swara Baby Products Limited equity shares on the National Stock Exchange of India (NSE) for the trading session of 11 December 2026 is greater than ₹111.00, and NO if it is ₹111.00 or lower. The closing price is the value NSE reports for that session — for example in NSE's daily \"Security-wise price volume\" report, available under https://www.nseindia.com/all-reports, or on the NSE quote page for the listed symbol. If no NSE closing price is available for 11 December 2026, the BSE closing price for that date is used instead; if neither exchange trades the stock at all on 11 December 2026 (exchange holiday or full-day suspension), the closing price of the next session in which the stock trades on NSE, or failing that on BSE, is used.",
+      "fine_print": "₹111.00 is the upper end of the IPO price band and serves as a fixed threshold; it does not change if the final issue price is set below ₹111. If the shares have not commenced trading on either NSE or BSE on or before 11 December 2026, the question is annulled.",
+      "open_time": "2026-12-01T03:54:24Z",
+      "close_time": "2026-12-01T06:54:24Z",
+      "scheduled_resolution_time": "2026-12-11T14:30:00Z",
+      "deadline": "2026-12-01T06:54:24Z"
     }
   ],
   "skipped": [],
