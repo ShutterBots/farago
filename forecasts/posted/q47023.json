@@ -1,0 +1,26 @@
+{
+  "question_id": 47023,
+  "post_id": 46766,
+  "type": "discrete",
+  "percentiles": {
+    "0.5": -35.3,
+    "1": -34.3,
+    "5": -32.5,
+    "10": -31.6,
+    "25": -30.1,
+    "50": -28.8,
+    "75": -27.6,
+    "90": -26.5,
+    "95": -25.8,
+    "99": -24.3,
+    "99.5": -23.6
+  },
+  "reasoning": "**What is asked.** Donald Trump's net approval (approve minus disapprove) in the FiftyPlusOne average for 31 December 2026, as first read on or after 1 January 2027. No other source counts, and FiftyPlusOne runs several points below most other averages.\n\n**Starting point.** FiftyPlusOne's weekly update of 25 November 2026 put the average at 34.0% approve and 62.4% disapprove, a net of -28.4, and said it had not changed much that week. Earlier readings from the same average: -27.7 on 23 September and -27.1 on 12 November (as listed on Wikipedia). It has sat between about -27 and -28.5 for two months, the lowest level of the term.\n\n**How far it moves.** FiftyPlusOne's own weekly posts through 2026 give changes over four-to-seven-week stretches of roughly -3.1, +1.0, -2.6, -4.1 and +0.6 points: a spread of about 2 points, with a downward lean of about 1 point a month since April (-20.2 on 17 April). The average can also jump by more than a point within a week (-24.9 on 31 July, -23.1 on 6 August).\n\n**Recent evidence.** Other averages are still slipping after the 3 November midterms: RealClearPolitics went from -20.5 on 12 November to -22.1 on 29 November, and PollCheck shows -1.5 over 30 days to 30 November. Late-November polls scatter around the average (Economist/YouGov -30 on 20 to 23 November, Reuters/Ipsos -34 on 13 to 16 November, Morning Consult -17 on 16 to 21 November). Government funding runs out on 11 December; a stopgap is the likeliest outcome (Newsweek, 30 November), but a lapse would add downside.\n\n**What would move it.** A reading above -26 needs a clear recovery, for instance a funding deal plus a bipartisan turn on health care. A reading below -32 needs a new shock such as a shutdown or bad news from the Iran war.\n\n**Forecast.** Median -28.8, with 90% of the probability between -32.5 and -25.8.",
+  "posted_at": "2026-12-01T04:03:51Z",
+  "posted_as": "0.5%: -35.3, 1%: -34.3, 5%: -32.5, 10%: -31.6, 25%: -30.1, 50%: -28.8, 75%: -27.6, 90%: -26.5, 95%: -25.8, 99%: -24.3, 99.5%: -23.6",
+  "question_title": "What will Donald Trump's net approval be on December 31, 2026?",
+  "question_url": "https://www.metaculus.com/questions/46766",
+  "tournaments": [
+    "fall-futureeval-2026"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "question_id": 47123,
+  "post_id": 46865,
+  "type": "discrete",
+  "percentiles": {
+    "0.5": -0.4773,
+    "1": -0.4545,
+    "5": -0.2727,
+    "10": -0.0455,
+    "22": 0.5,
+    "25": 0.5896,
+    "50": 1.3358,
+    "55.5": 1.5,
+    "75": 2.28,
+    "80.5": 2.5,
+    "90": 3.26,
+    "93": 3.5,
+    "95": 3.9255,
+    "97.7": 4.5,
+    "99": 5.3667,
+    "99.2": 5.5,
+    "99.7": 6.5,
+    "99.9": 7.5
+  },
+  "reasoning": "**What is asked.** The number of orbital launch attempts that lift off worldwide from 00:00 UTC on 10 December to 12:00 UTC on 11 December 2026, a 36-hour window, counted from Wikipedia's launch table (supplemented from Jonathan McDowell's launch log) late on 11 December.\n\n**Base rate.** Flight Atlas counts 283 attempts in 2026 up to 30 November, about 0.85 a day, which gives 1.3 for a 36-hour window; the week to 27 November ran at about 1.3 a day, which would give 2. With a mean of 1.3 to 1.5, roughly a quarter of such windows see no launch.\n\n**Evidence for this window.**\n- Next Spaceflight (snapshot from late November) lists one launch inside it: a Long March 12 with SatNet satellites from Wenchang on 10 December at about 07:00 UTC, marked as to be confirmed after an earlier slip. I give it about 38% to fly inside the window.\n- The other dated December launches fall outside it: Kuaizhou 11 on 2 December, Falcon 9 NROL-132 on 3 December, CHORUS on 4 December, OneWeb 21 on 6 December and Ariane 62 no earlier than 17 December (SpaceNexus and Space Launch Schedule, read 1 December).\n- SpaceX's Starlink cadence is well below last year's: Wikipedia's Starlink list shows four Falcon 9 Starlink launches in October 2026, all from Vandenberg. That lowers the chance of an unannounced Starlink flight landing in the window, although Starlink 15-21, several Electron missions and most Chinese year-end launches are still undated.\n\n**Combining.** The Long March 12 at 38%, plus a Poisson mean of about 1.1 for everything not yet dated (other Chinese launches, SpaceX, Rocket Lab, unannounced Russian military flights), gives a mean near 1.5.\n\n**What would change it.** A slip of the Long March 12 and a quiet stretch gives 0. A cluster of Chinese year-end launches together with a Starlink flight gives 3 or more.\n\n**Forecast.** 0 launches 22%, 1 launch 33.5%, 2 launches 25%, 3 launches 12.5%, 4 launches 4.7%, 5 or more 2.3%. The median is 1.",
+  "posted_at": "2026-12-01T04:03:51Z",
+  "posted_as": "0.5%: -0.4773, 1%: -0.4545, 5%: -0.2727, 10%: -0.0455, 22%: 0.5, 25%: 0.5896, 50%: 1.3358, 55.5%: 1.5, 75%: 2.28, 80.5%: 2.5, 90%: 3.26, 93%: 3.5, 95%: 3.9255, 97.7%: 4.5, 99%: 5.3667, 99.2%: 5.5, 99.7%: 6.5, 99.9%: 7.5",
+  "question_title": "How many orbital launch attempts will lift off worldwide between 00:00 UTC on 10 December and 12:00 UTC on 11 December 2026?",
+  "question_url": "https://www.metaculus.com/questions/46865",
+  "tournaments": [
+    "minibench"
+  ]
+}
