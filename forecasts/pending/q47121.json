@@ -1,0 +1,12 @@
+{
+  "question_id": 47121,
+  "post_id": 46863,
+  "type": "multiple_choice",
+  "probabilities": {
+    "Kp 2.67 or lower": 0.69,
+    "Kp 3.00, 3.33 or 3.67": 0.2,
+    "Kp 4.00, 4.33 or 4.67": 0.075,
+    "Kp 5.00 or higher": 0.035
+  },
+  "reasoning": "**What is asked.** The highest NOAA SWPC estimated planetary Kp among the eight 3-hour intervals of 10 December 2026 (UTC), read from the SWPC Kp feed on 11 December. The bins split at 3.00, 4.00 and 5.00, so a reading of 4.67, which NOAA treats as a G1 alert, still falls in the third bin.\n\n**Base rate.** GFZ's nowcast Kp file for November 2026 gives daily maxima of 2.67 or lower on 19 of 30 days, 3.00 to 3.67 on 6, 4.00 to 4.67 on 3, and 5.00 or higher on 2. Activity is dominated by recurrent coronal-hole streams, so the position in the 27-day solar rotation matters more than the monthly average.\n\n**Evidence for this day.**\n- SWPC's 27-day outlook issued 30 November 2026 (05:08 UTC) lists 10 December with a largest Kp of 2 and an A index of 5, inside a quiet run from 8 to 14 December. It puts the disturbed days at 4 to 6 December (Kp 5, 4, 4) and 15 to 16 December (Kp 3, 4).\n- One rotation earlier, 13 November was the quietest day of the month in the GFZ file (maximum Kp 1.00, Ap 3), and every day from 11 to 17 November stayed at 2.67 or below. The large southern coronal hole that produced Kp 5 on 7 November had faded to quiet within five days, which maps to quiet by about 9 December.\n- Solar activity is very low (radio flux near 105, small simple sunspot regions), which limits the chance of an Earth-directed CME. The one CME-driven disturbance in November, on the 19th, peaked at 4.67.\n\n**What would give another outcome.** A broader or longer-lasting stream than last rotation, a newly formed coronal hole, or a glancing CME launched around 6 to 8 December. Isolated unsettled intervals of Kp 3 also turn up on days forecast as quiet, as on 4 and 6 November.\n\n**Forecast.** Kp 2.67 or lower 69%, Kp 3.00 to 3.67 20%, Kp 4.00 to 4.67 7.5%, Kp 5.00 or higher 3.5%."
+}
