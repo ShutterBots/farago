@@ -1,0 +1,14 @@
+{
+  "question_id": 47142,
+  "post_id": 46884,
+  "type": "binary",
+  "probability": 0.07,
+  "reasoning": "**What is asked.** Whether the Assemblée nationale adopts the anti-foreign-interference bill (n° 3388) as a whole at first reading in a sitting convened on or before Friday 11 December 2026, as recorded on the Assembly's dossier page. A later vote is No.\n\n**Starting point.** On the merits the bill would pass: the Senate adopted it 340-0 on 20 October with only 45 floor amendments, and about 59 amendments are tabled for the Assembly's law committee on 2 December. With the floor time first planned (8, 9 and 11 December, no solemn vote listed) I would have been near 65%.\n\n**What changed.** The Conférence des présidents met this morning, 1 December. Its published relevé de conclusions says the agenda for 7, 8, 9 and 11 December \"a été modifié et sera le suivant\": Monday, the new reading of the 2027 social-security budget (PLFSS); Tuesday, three joint-committee texts; Wednesday, four ratification bills, then \"suite de la nouvelle lecture\" of the PLFSS; Friday 11, morning, afternoon and evening, the PLFSS again. The interference bill, which the agenda of 24 November had on 8, 9 and 11 December, is on none of those days. Thursday 10 is the Démocrates' reserved day, and the week of 14 December already belongs to the private higher-education bill. Some calendar entries on the Assembly's site still showed the old order at midday; the relevé is the newer, authoritative source.\n\n**What a Yes would take.** The budget debate would have to release the floor early: a 49.3 or an adopted rejection motion by about 8-9 December. LCP (30 Nov) reports Lecornu is seeing party leaders this week to gauge the risk of a 49.3, and the RN says it would vote against the budget. The Government would then have to relist the bill, most likely at the next Conférence on 8 December, and finish it, final vote included, by Friday night. Clearing the whole week for the budget suggests it expects a full debate. I put an early release at roughly 25%, and relisting plus completion in time at about 30% of that.\n\n**Forecast: 7%.**",
+  "posted_at": "2026-12-01T11:57:45Z",
+  "posted_as": "7.0%",
+  "question_title": "Will the Assemblée nationale adopt the anti-foreign-interference bill at first reading by the end of its sitting of 11 December 2026?",
+  "question_url": "https://www.metaculus.com/questions/46884",
+  "tournaments": [
+    "minibench"
+  ]
+}
