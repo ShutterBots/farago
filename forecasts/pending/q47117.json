@@ -1,0 +1,22 @@
+{
+  "question_id": 47117,
+  "post_id": 46859,
+  "type": "numeric",
+  "percentiles": {
+    "1": 10,
+    "2.5": 62,
+    "5": 84,
+    "10": 95,
+    "25": 116,
+    "50": 140,
+    "75": 166,
+    "80": 176,
+    "85": 195,
+    "87.5": 240,
+    "90": 310,
+    "95": 430,
+    "98": 580,
+    "99": 670
+  },
+  "reasoning": "**Question.** The total number of attack drones Ukraine's Air Force says Russia launched in the overnight attack covered by its morning summary of 11 December 2026 (normally counted from 18:00 on 10 December).\n\n**Starting point.** I read the Air Force's own Telegram summaries for the 20 nights ending 11 to 30 November 2026. The totals were 163, 123, 117, 96, 132, 158, 306, 141, 98, 404, 148, 186, 153, 96, 112, 113, 155, 162, 140 and 139. Median 140, mean 157. Eighteen of the twenty fall between 96 and 186. The other two, 306 on 17 November and 404 (with 84 cruise missiles) on 20 November, were combined mass strikes.\n\n**Evidence.**\n- Routine nights have been steady: 112, 113, 155, 162, 140 and 139 over the last six (Air Force, 25-30 November).\n- Mass strikes come roughly one night in eight to ten. The first ten days of November were heavier (3,519 drones, day and night together), and Zelensky counted more than 1,960 in the week to 29 November. Winter targeting of the power grid and Putin's promised retaliation for refinery strikes keep that risk alive, but nothing ties a mass strike to this particular night.\n- A ceasefire by 10 December looks remote. Lavrov ruled out a pause after Zelensky's offer of a truce on the current line, and Zelensky rejected the US-mediated draft (reports of 29-30 November). I give a near-zero night 1 to 2%.\n\n**The other outcomes.** A mass strike that night would put the figure at 300 to 700. A truce, or bad weather over the launch sites, would put it well below 90.\n\n**Forecast.** Median 140; 25th to 75th percentile 116 to 166; 5th to 95th 84 to 430. About 12% above 250, 5% above 430 and between 1 and 2% above the 600 bound."
+}
