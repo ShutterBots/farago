@@ -1,0 +1,14 @@
+{
+  "question_id": 47146,
+  "post_id": 46888,
+  "type": "binary",
+  "probability": 0.19,
+  "reasoning": "**Question.** Will Farside's \"Total\" for US spot bitcoin ETFs on 10 December 2026 show a net outflow larger than US$400M (more negative than -400.0)? It resolves from the Farside table once all funds have reported, with SoSoValue as the fallback.\n\n**Base rate.** In Farside's daily history (724 sessions since January 2024) 52 sessions (7%) had outflows above $400M; in 2026 it is 28 of 229 (12%). The rate is far higher right now: 7 of November's 20 sessions and 5 of the last 8 cleared the bar, and the 10-session average is -$386M, the heaviest stretch on record. But 10 December is eight sessions after the last print, and these bursts fade. After a $400M+ outflow day, a session five to eleven days later was also above $400M about 15% of the time (about 20% since October 2025). In the four earlier episodes where the 10-session average fell below -$300M, the session eight days later never cleared the bar (0 of 18; the closest was -$396M).\n\n**Recent evidence.**\n- Farside, 30 Nov 2026: -$423.5M, the ninth straight outflow session, with IBIT at -$410M. November totalled a record -$6.2B.\n- CoinDesk, 1 Dec: bitcoin rebounded to about $61,100 from an overnight low near $57,800; the largest put position halved and implied volatility eased.\n- The Block and CoinDesk, 1 Dec: a quarter-point Fed hike on 9 December is almost fully priced (CME FedWatch 99.6%), and November CPI lands at 8:30 am ET on 10 December. Sessions right after Fed decisions produced $400M+ outflows 3 times in 23 (December 2024, October 2025, January 2026).\n\n**What Yes needs.** The redemption wave, mostly from IBIT, must still be running at November's pace eight sessions from now, or a hawkish Fed and a hot CPI must set off a fresh risk-off day. Even inside November's record run only about a third of sessions cleared $400M.\n\n**Forecast.** About one chance in three that the regime persists (roughly 40% hit rate), one in three of moderate outflows (15 to 20%), otherwise about 5%: near 20%, in line with the historical persistence rates. **19%**.",
+  "posted_at": "2026-12-01T14:52:28Z",
+  "posted_as": "19.0%",
+  "question_title": "Will US spot bitcoin ETFs record more than $400 million in net outflows on 10 December 2026?",
+  "question_url": "https://www.metaculus.com/questions/46888",
+  "tournaments": [
+    "minibench"
+  ]
+}

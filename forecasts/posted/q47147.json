@@ -1,0 +1,14 @@
+{
+  "question_id": 47147,
+  "post_id": 46889,
+  "type": "binary",
+  "probability": 0.02,
+  "reasoning": "**Question.** Will at least 10 of the 127 MNAs elected on 5 October 2026 have taken the section 128 oath of allegiance to King Charles III by 11 December 2026 (Eastern Time)? The count stands at zero.\n\n**Base rate.** Since Bill 4 (December 2022) made the royal oath optional, no member has been obliged to take it, and at the swearings-in of 15 to 29 October 2026 all 127 took only the oath to the people of Quebec. Without legal compulsion the default is that nobody swears. Ten oaths in ten days would take a caucus-level decision by the Liberals (39) or the Conservatives (19).\n\n**Recent evidence.**\n- La Presse and Radio-Canada, 30 Nov 2026: Court of Appeal Justice Lori Renée Weitzman suspended the Superior Court's 23 November order and granted leave to appeal. Bill 4 applies again and the oath stays optional until the appeal is heard on 11 January 2027, a month after this question's deadline.\n- Same reports: all four parties welcomed the ruling. Premier St-Pierre Plamondon said members will sit without swearing allegiance to the monarchy; Liberal leader Charles Milliard said debate on real priorities can finally begin; Conservative leader Éric Duhaime called it excellent news. The deputy premier criticised both opposition leaders for having considered the oath at all.\n- Noovo, 1 Dec: the 127 members return today for eight sitting days ending 11 December. Duhaime's readiness on 24 November to swear \"discreetly\" was tied to there being no other legal way to sit, and Milliard said he did not wish to go there.\n\n**What Yes needs.** A new court order reinstating the requirement before 11 December (none is scheduled; the next hearing is in January), followed by compliance from an opposition caucus. Or a voluntary mass oath by Liberal or Conservative members, which now serves no legal purpose and carries a political cost in Quebec. Neither path has visible momentum.\n\n**Forecast.** The one thing that could have forced oaths has been removed for the whole window. **2%**.",
+  "posted_at": "2026-12-01T14:52:28Z",
+  "posted_as": "2.0%",
+  "question_title": "Will at least 10 of Quebec's 127 MNAs have taken the oath of allegiance to King Charles III by December 11, 2026?",
+  "question_url": "https://www.metaculus.com/questions/46889",
+  "tournaments": [
+    "minibench"
+  ]
+}
