@@ -1,0 +1,27 @@
+{
+  "question_id": 47129,
+  "post_id": 46871,
+  "type": "discrete",
+  "percentiles": {
+    "1.2": 7.9,
+    "3.5": 8.0,
+    "9": 8.1,
+    "18": 8.2,
+    "32": 8.3,
+    "50": 8.4,
+    "68.5": 8.5,
+    "83.5": 8.6,
+    "92.5": 8.7,
+    "96.8": 8.8,
+    "98.7": 8.9,
+    "99.5": 9.0
+  },
+  "reasoning": "**What is asked:** the IEA's first published estimate of Russia's crude oil production in November 2026, from the Oil Market Report due on 11 December. Answers can fall below 8.00 or above 9.20 mb/d.\n\n**Starting point:** the IEA's last report put Russia at 8.52 mb/d in September and 8.73 mb/d in October. Its monthly figure follows the outlets for crude, refinery intake plus exports, but only in part: it fell 0.20 mb/d in August, when exports dropped by 0.33 mb/d, and rose 0.21 mb/d in October, when Kpler saw refinery runs recover to an average of 4.3 mb/d. Storage takes up some of each swing.\n\n**Evidence for November:**\n- Refining collapsed. Crude processing fell from over 700,000 tonnes a day at the end of October to about 400,000 by 18 November (Reuters), and Rystad put runs at 2.6–2.7 mb/d on 23 November, the lowest in more than 20 years. Averaged over the month that is roughly 3.3–3.8 mb/d by my estimate, well below October.\n- Exports took up part of the slack. Seaborne crude shipments averaged 3.9 mb/d in the four weeks to 15 November and to 22 November, the highest since late July, with 4.32 mb/d in the week to 15 November (Bloomberg tanker tracking). That is about 0.25 mb/d more than in October.\n- Pumping stations and ports were hit as well, and Kpler noted in October that Russia has had to curtail output when outlets close, because it has little spare tank storage.\n\nOutlets therefore shrank by roughly 0.3–0.8 mb/d from October. If the IEA passes on about half, as in earlier months, November comes out near 8.45 mb/d; a full pass-through gives about 8.2.\n\n**What would give another outcome:** a figure at or above 8.73 needs large stock building or refinery data much stronger than reported; a figure below 8.0 needs the IEA to count nearly all of the late-November refining loss as shut-in output.\n\n**Forecast:** median 8.40 mb/d, with a 90% range of about 8.03 to 8.76, about 3% below 8.00 and about 8% at 8.70 or above.",
+  "posted_at": "2026-12-01T05:14:03Z",
+  "posted_as": "1.2%: 7.9, 3.5%: 8, 9%: 8.1, 18%: 8.2, 32%: 8.3, 50%: 8.4, 68.5%: 8.5, 83.5%: 8.6, 92.5%: 8.7, 96.8%: 8.8, 98.7%: 8.9, 99.5%: 9",
+  "question_title": "What will the IEA's December 2026 Oil Market Report estimate for Russia's November 2026 crude oil production be?",
+  "question_url": "https://www.metaculus.com/questions/46871",
+  "tournaments": [
+    "minibench"
+  ]
+}
